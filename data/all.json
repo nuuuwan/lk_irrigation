@@ -1,5 +1,130 @@
 [
   {
+    "station_name": "Putupaula",
+    "time_ut": 1795903417,
+    "water_level_m": 1.36
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1795903336,
+    "water_level_m": 2.06
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1795903335,
+    "water_level_m": 2.1
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1795903334,
+    "water_level_m": 2.1
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1795903299,
+    "water_level_m": 5.06
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1795903249,
+    "water_level_m": 5.07
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1795902894,
+    "water_level_m": 2.84
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1795902880,
+    "water_level_m": 1.24
+  },
+  {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1795902286,
+    "water_level_m": 0.88392
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1795902173,
+    "water_level_m": 3.85
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1795901824,
+    "water_level_m": 2.28
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1795901813,
+    "water_level_m": 0.97
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1795901811,
+    "water_level_m": 2.91
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1795901804,
+    "water_level_m": 1.01
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1795901777,
+    "water_level_m": 2.89
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1795901775,
+    "water_level_m": 1.65
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1795901767,
+    "water_level_m": 1.21
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1795901696,
+    "water_level_m": 4.51
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1795901689,
+    "water_level_m": 3.27
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1795901689,
+    "water_level_m": 2.92
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1795901654,
+    "water_level_m": 0.74
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1795901626,
+    "water_level_m": 0.99
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1795901613,
+    "water_level_m": 11.22
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1795901598,
+    "water_level_m": 2.56
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1795901595,
+    "water_level_m": 1.18
+  },
+  {
     "station_name": "Katharagama",
     "time_ut": 1795901582,
     "water_level_m": 0.38
