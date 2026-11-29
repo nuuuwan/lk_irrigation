@@ -18,7 +18,7 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **41** measurements in the last **1 hour**.*
+*There were **38** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
@@ -60,9 +60,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-11-29 06:01:28 | Magura (Kalu Ganga) | 3.47 | 🟢 Normal | -0.139 |  |
 | 2026-11-29 06:01:12 | Kalawellawa (Millakanda) (Kalu Ganga) | 5.00 | 🟡 Alert | -0.169 |  |
 | 2026-11-29 06:00:16 | Rathnapura (Kalu Ganga) | 4.36 | 🟢 Normal | -0.079 |  |
-| 2026-11-29 05:47:01 | Kalawellawa (Millakanda) (Kalu Ganga) | 5.04 | 🟡 Alert | -0.169 |  |
-| 2026-11-29 05:36:06 | Katharagama (Menik Ganga) | 0.38 | 🟢 Normal | 0.000 |  |
-| 2026-11-29 05:32:50 | Urawa (Nilwala Ganga) | 1.15 | 🟢 Normal | -0.082 |  |
 
 ## Latest by Station
 
