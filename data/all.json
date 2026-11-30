@@ -1,5 +1,85 @@
 [
   {
+    "station_name": "Katharagama",
+    "time_ut": 1796074380,
+    "water_level_m": 0.56
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1796074378,
+    "water_level_m": 0.57
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1796074360,
+    "water_level_m": 1.43
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1796074346,
+    "water_level_m": 1.12
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1796074330,
+    "water_level_m": 1.94
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796074330,
+    "water_level_m": 2.59
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1796074326,
+    "water_level_m": 0.45
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1796074324,
+    "water_level_m": 1.29
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796074314,
+    "water_level_m": 0.8
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1796074303,
+    "water_level_m": 2.35
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1796074299,
+    "water_level_m": 4.97
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796074287,
+    "water_level_m": 10.0
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1796074272,
+    "water_level_m": 5.5
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1796074270,
+    "water_level_m": 3.47
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1796074219,
+    "water_level_m": 0.41
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796072891,
+    "water_level_m": 2.65
+  },
+  {
     "station_name": "Yaka Wewa",
     "time_ut": 1796072407,
     "water_level_m": 0.48
