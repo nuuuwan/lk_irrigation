@@ -1,5 +1,200 @@
 [
   {
+    "station_name": "Magura",
+    "time_ut": 1796028349,
+    "water_level_m": 1.98
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1796028220,
+    "water_level_m": 2.08
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796028059,
+    "water_level_m": 2.38
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1796027943,
+    "water_level_m": 1.45
+  },
+  {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1796027910,
+    "water_level_m": 0.42672
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1796027880,
+    "water_level_m": 0.82
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796027868,
+    "water_level_m": 10.05
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1796027856,
+    "water_level_m": 0.79
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1796027825,
+    "water_level_m": 1.2
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1796027793,
+    "water_level_m": 3.74
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1796027760,
+    "water_level_m": 5.6
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1796027753,
+    "water_level_m": 0.43
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1796027716,
+    "water_level_m": 6.13
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1796027697,
+    "water_level_m": 2.83
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1796027694,
+    "water_level_m": 1.88
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1796027679,
+    "water_level_m": 1.72
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796027647,
+    "water_level_m": 1.12
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1796027642,
+    "water_level_m": 0.56
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1796027616,
+    "water_level_m": 1.7
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1796027615,
+    "water_level_m": 2.2
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1796027614,
+    "water_level_m": 0.49
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1796027604,
+    "water_level_m": 1.85
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1796027593,
+    "water_level_m": 0.63
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1796027573,
+    "water_level_m": 1.55
+  },
+  {
+    "station_name": "Galgamuwa",
+    "time_ut": 1796027542,
+    "water_level_m": 0.18
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1796027537,
+    "water_level_m": 0.87
+  },
+  {
+    "station_name": "Thanthirimale",
+    "time_ut": 1796027532,
+    "water_level_m": 1.24
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1796027530,
+    "water_level_m": 1.23
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1796027526,
+    "water_level_m": 1.66
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1796027524,
+    "water_level_m": 2.3
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1796027507,
+    "water_level_m": 0.46
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796027505,
+    "water_level_m": 1.69
+  },
+  {
+    "station_name": "Weraganthota",
+    "time_ut": 1796027480,
+    "water_level_m": -1.19
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1796027460,
+    "water_level_m": 2.03
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1796027456,
+    "water_level_m": 1.0
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1796027450,
+    "water_level_m": 1.47
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1796027422,
+    "water_level_m": 0.85
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1796027411,
+    "water_level_m": 0.6
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1796027401,
+    "water_level_m": 0.85
+  },
+  {
     "station_name": "Thanthirimale",
     "time_ut": 1796025240,
     "water_level_m": 1.25
