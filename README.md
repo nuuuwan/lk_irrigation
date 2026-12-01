@@ -1,11 +1,11 @@
 # lk_irrigation 🇱🇰
 
 ![Status: Live](https://img.shields.io/badge/status-live-brightgreen)
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--01_16:08:14-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--01_16:21:22-green)
 
 Realtime Data about *River Water Levels* in Sri Lanka, from the [Irrigation Deptartment](https://www.irrigation.gov.lk)'s [Hydrology and Disaster Management](https://www.irrigation.gov.lk/web/index.php?option=com_content&view=article&id=27&Itemid=128&lang=en) Division.
 
-- [Complete Dataset](data/rwlds) with **330,791 measurements** from **39** stations.
+- [Complete Dataset](data/rwlds) with **330,793 measurements** from **39** stations.
 - [Scrape and load logic](src/lk_irrigation/rwld/RiverWaterLevelDataLoadMixin.py)
 - [Original Data source](https://www.arcgis.com/apps/dashboards/2cffe83c9ff5497d97375498bdf3ff38)
 
@@ -18,10 +18,12 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **36** measurements in the last **1 hour**.*
+*There were **37** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
+| 2026-12-01 16:21:22 | Thalgahagoda (Nilwala Ganga) | 1.24 | 🟢 Normal | -0.017 |  |
+| 2026-12-01 16:09:42 | Thawalama (Gin Ganga) | 1.78 | 🟢 Normal | 0.000 |  |
 | 2026-12-01 16:08:14 | Norwood (Kelani Ganga) | 0.79 | 🟢 Normal | 0.000 |  |
 | 2026-12-01 16:07:48 | Peradeniya (Mahaweli Ganga) | 2.41 | 🟢 Normal | -0.019 |  |
 | 2026-12-01 16:07:41 | Moraketiya (Walawe Ganga) | 1.10 | 🟢 Normal | 0.000 |  |
@@ -57,7 +59,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-01 16:01:10 | Baddegama (Gin Ganga) | 1.70 | 🟢 Normal | -0.082 |  |
 | 2026-12-01 16:01:06 | Siyambalanduwa (Heda Oya) | 0.60 | 🟢 Normal | 0.010 | 🔺 Rising |
 | 2026-12-01 16:00:49 | Thanthirimale (Malwathu Oya) | 1.07 | 🟢 Normal | -0.010 |  |
-| 2026-12-01 15:31:14 | Yaka Wewa (Ma Oya) | 0.48 | 🟢 Normal | 0.018 | 🔺 Rising |
 
 ## Latest by Station
 
@@ -83,22 +84,22 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-01 15:03:28 | Padiyathalawa (Maduru Oya) | 0.40 | 🟢 Normal | 0.000 |  |
 | 2026-12-01 16:07:41 | Moraketiya (Walawe Ganga) | 1.10 | 🟢 Normal | 0.000 |  |
 | 2026-12-01 16:06:53 | Badalgama (Maha Oya) | 2.68 | 🟢 Normal | 0.000 |  |
+| 2026-12-01 16:09:42 | Thawalama (Gin Ganga) | 1.78 | 🟢 Normal | 0.000 |  |
 | 2026-12-01 16:06:26 | Urawa (Nilwala Ganga) | 0.95 | 🟢 Normal | 0.000 |  |
 | 2026-12-01 16:05:08 | Thanamalwila (Kirindi Oya) | 1.29 | 🟢 Normal | 0.000 |  |
 | 2026-12-01 16:03:26 | Wellawaya (Kirindi Oya) | 1.19 | 🟢 Normal | -0.010 |  |
 | 2026-12-01 16:04:22 | Holombuwa (Kelani Ganga) | 0.70 | 🟢 Normal | -0.010 |  |
 | 2026-12-01 16:03:28 | Rathnapura (Kalu Ganga) | 1.59 | 🟢 Normal | -0.010 |  |
 | 2026-12-01 16:00:49 | Thanthirimale (Malwathu Oya) | 1.07 | 🟢 Normal | -0.010 |  |
-| 2026-12-01 15:03:28 | Thawalama (Gin Ganga) | 1.78 | 🟢 Normal | -0.010 |  |
 | 2026-12-01 16:02:18 | Katharagama (Menik Ganga) | 0.53 | 🟢 Normal | -0.010 |  |
 | 2026-12-01 16:02:48 | Ellagawa (Kalu Ganga) | 5.20 | 🟢 Normal | -0.011 |  |
+| 2026-12-01 16:21:22 | Thalgahagoda (Nilwala Ganga) | 1.24 | 🟢 Normal | -0.017 |  |
 | 2026-12-01 16:05:45 | Kuda Oya (Kirindi Oya) | 1.54 | 🟢 Normal | -0.019 |  |
 | 2026-12-01 16:07:48 | Peradeniya (Mahaweli Ganga) | 2.41 | 🟢 Normal | -0.019 |  |
 | 2026-12-01 16:04:04 | Magura (Kalu Ganga) | 1.97 | 🟢 Normal | -0.020 |  |
 | 2026-12-01 16:03:38 | Putupaula (Kalu Ganga) | 0.70 | 🟢 Normal | -0.020 |  |
 | 2026-12-01 16:01:42 | Pitabeddara (Nilwala Ganga) | 1.31 | 🟢 Normal | -0.020 |  |
 | 2026-12-01 15:04:46 | Panadugama (Nilwala Ganga) | 4.55 | 🟢 Normal | -0.020 |  |
-| 2026-12-01 15:09:01 | Thalgahagoda (Nilwala Ganga) | 1.26 | 🟢 Normal | -0.023 |  |
 | 2026-12-01 16:02:02 | Thaldena (Mahaweli Ganga) | 0.40 | 🟢 Normal | -0.030 |  |
 | 2026-12-01 16:02:13 | Kalawellawa (Millakanda) (Kalu Ganga) | 3.42 | 🟢 Normal | -0.031 |  |
 | 2026-12-01 16:03:30 | Glencourse (Kelani Ganga) | 9.78 | 🟢 Normal | -0.073 |  |
@@ -179,6 +180,10 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ![Badalgama](images/stations/badalgama.png)
 
+### Thawalama (Gin Ganga)
+
+![Thawalama](images/stations/thawalama.png)
+
 ### Urawa (Nilwala Ganga)
 
 ![Urawa](images/stations/urawa.png)
@@ -203,10 +208,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ![Thanthirimale](images/stations/thanthirimale.png)
 
-### Thawalama (Gin Ganga)
-
-![Thawalama](images/stations/thawalama.png)
-
 ### Katharagama (Menik Ganga)
 
 ![Katharagama](images/stations/katharagama.png)
@@ -214,6 +215,10 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 ### Ellagawa (Kalu Ganga)
 
 ![Ellagawa](images/stations/ellagawa.png)
+
+### Thalgahagoda (Nilwala Ganga)
+
+![Thalgahagoda](images/stations/thalgahagoda.png)
 
 ### Kuda Oya (Kirindi Oya)
 
@@ -238,10 +243,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 ### Panadugama (Nilwala Ganga)
 
 ![Panadugama](images/stations/panadugama.png)
-
-### Thalgahagoda (Nilwala Ganga)
-
-![Thalgahagoda](images/stations/thalgahagoda.png)
 
 ### Thaldena (Mahaweli Ganga)
 
