@@ -1,5 +1,30 @@
 [
   {
+    "station_name": "Horowpothana",
+    "time_ut": 1796094090,
+    "water_level_m": 1.91
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1796093957,
+    "water_level_m": 0.99
+  },
+  {
+    "station_name": "Thanthirimale",
+    "time_ut": 1796093786,
+    "water_level_m": 1.14
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796093171,
+    "water_level_m": 2.61
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1796092927,
+    "water_level_m": 4.79
+  },
+  {
     "station_name": "Rathnapura",
     "time_ut": 1796092810,
     "water_level_m": 1.69
