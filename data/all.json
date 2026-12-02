@@ -1,5 +1,15 @@
 [
   {
+    "station_name": "Peradeniya",
+    "time_ut": 1796244645,
+    "water_level_m": 3.3
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1796244126,
+    "water_level_m": 2.6
+  },
+  {
     "station_name": "Thanamalwila",
     "time_ut": 1796243817,
     "water_level_m": 1.22
