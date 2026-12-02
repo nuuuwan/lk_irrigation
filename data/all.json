@@ -1,5 +1,35 @@
 [
   {
+    "station_name": "Horowpothana",
+    "time_ut": 1796212236,
+    "water_level_m": 3.92
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796211768,
+    "water_level_m": 3.89
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1796211727,
+    "water_level_m": 0.46
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1796211681,
+    "water_level_m": 1.92
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1796211505,
+    "water_level_m": 2.6
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1796211492,
+    "water_level_m": 1.94
+  },
+  {
     "station_name": "Badalgama",
     "time_ut": 1796211439,
     "water_level_m": 2.61
