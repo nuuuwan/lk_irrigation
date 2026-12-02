@@ -1,5 +1,20 @@
 [
   {
+    "station_name": "Panadugama",
+    "time_ut": 1796248636,
+    "water_level_m": 5.42
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1796247455,
+    "water_level_m": 1.11
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1796247431,
+    "water_level_m": 2.64
+  },
+  {
     "station_name": "Dunamale",
     "time_ut": 1796247395,
     "water_level_m": 3.55
