@@ -1,15 +1,15 @@
 # lk_irrigation 🇱🇰
 
 ![Status: Live](https://img.shields.io/badge/status-live-brightgreen)
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_18:09:59-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_19:08:51-green)
 
 Realtime Data about *River Water Levels* in Sri Lanka, from the [Irrigation Deptartment](https://www.irrigation.gov.lk)'s [Hydrology and Disaster Management](https://www.irrigation.gov.lk/web/index.php?option=com_content&view=article&id=27&Itemid=128&lang=en) Division.
 
-- [Complete Dataset](data/rwlds) with **331,768 measurements** from **39** stations.
+- [Complete Dataset](data/rwlds) with **331,800 measurements** from **39** stations.
 - [Scrape and load logic](src/lk_irrigation/rwld/RiverWaterLevelDataLoadMixin.py)
 - [Original Data source](https://www.arcgis.com/apps/dashboards/2cffe83c9ff5497d97375498bdf3ff38)
 
-🇱🇰 River water alerts: 🟡 Magura — Alert
+🇱🇰 River water alerts: 🟡 Panadugama — Alert; 🟡 Magura — Alert
 Source: Sri Lanka Irrigation Department https://www.irrigation.gov.lk
 Repo: https://github.com/nuuuwan/lk_irrigation
 ## River Water Level Map
@@ -18,48 +18,41 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **38** measurements in the last **1 hour**.*
+*There were **31** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
-| 2026-12-02 18:09:59 | Thanthirimale (Malwathu Oya) | 1.50 | 🟢 Normal | -0.035 |  |
-| 2026-12-02 18:09:41 | Galgamuwa (Mee Oya) | 0.29 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:09:23 | Urawa (Nilwala Ganga) | 2.28 | 🟢 Normal | 0.011 | 🔺 Rising |
-| 2026-12-02 18:08:13 | Horowpothana (Yan Oya) | 4.40 | 🟢 Normal | 0.605 | 🔺 Rising |
-| 2026-12-02 18:07:51 | Nagalagam Street (Kelani Ganga) | 0.58 | 🟢 Normal | 0.030 | 🔺 Rising |
-| 2026-12-02 18:06:47 | Holombuwa (Kelani Ganga) | 1.24 | 🟢 Normal | 0.083 | 🔺 Rising |
-| 2026-12-02 18:06:33 | Pitabeddara (Nilwala Ganga) | 2.30 | 🟢 Normal | 0.336 | 🔺 Rising |
-| 2026-12-02 18:06:29 | Baddegama (Gin Ganga) | 2.04 | 🟢 Normal | 0.131 | 🔺 Rising |
-| 2026-12-02 18:06:05 | Giriulla (Maha Oya) | 1.38 | 🟢 Normal | 0.039 | 🔺 Rising |
-| 2026-12-02 18:06:05 | Badalgama (Maha Oya) | 2.62 | 🟢 Normal | 0.010 | 🔺 Rising |
-| 2026-12-02 18:05:52 | Deraniyagala (Kelani Ganga) | 0.87 | 🟢 Normal | 0.119 | 🔺 Rising |
-| 2026-12-02 18:05:38 | Thalgahagoda (Nilwala Ganga) | 1.08 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:05:27 | Glencourse (Kelani Ganga) | 10.58 | 🟢 Normal | 0.541 | 🔺 Rising |
-| 2026-12-02 18:04:58 | Manampitiya (Mahaweli Ganga) | 1.60 | 🟢 Normal | 0.020 | 🔺 Rising |
-| 2026-12-02 18:04:35 | Norwood (Kelani Ganga) | 1.14 | 🟢 Normal | -0.098 |  |
-| 2026-12-02 18:04:34 | Padiyathalawa (Maduru Oya) | 1.02 | 🟢 Normal | 0.119 | 🔺 Rising |
-| 2026-12-02 18:04:27 | Hanwella (Kelani Ganga) | 1.74 | 🟢 Normal | 0.079 | 🔺 Rising |
-| 2026-12-02 18:04:20 | Panadugama (Nilwala Ganga) | 4.73 | 🟢 Normal | 0.401 | 🔺 Rising |
-| 2026-12-02 18:04:02 | Katharagama (Menik Ganga) | 0.33 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:03:58 | Thanamalwila (Kirindi Oya) | 1.23 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:03:36 | Moragaswewa (Deduru Oya) | 0.43 | 🟢 Normal | -0.010 |  |
-| 2026-12-02 18:03:23 | Nakkala (Kumbukkan Oya) | 1.02 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:03:21 | Thaldena (Mahaweli Ganga) | 0.46 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:03:21 | Magura (Kalu Ganga) | 4.20 | 🟡 Alert | 0.368 | 🔺 Rising |
-| 2026-12-02 18:03:15 | Ellagawa (Kalu Ganga) | 5.96 | 🟢 Normal | 0.062 | 🔺 Rising |
-| 2026-12-02 18:03:05 | Kithulgala (Kelani Ganga) | 2.07 | 🟢 Normal | 0.219 | 🔺 Rising |
-| 2026-12-02 18:02:44 | Weraganthota (Mahaweli Ganga) | -1.90 | 🟢 Normal | 0.049 | 🔺 Rising |
-| 2026-12-02 18:02:41 | Yaka Wewa (Ma Oya) | 0.90 | 🟢 Normal | 0.101 | 🔺 Rising |
-| 2026-12-02 18:02:40 | Rathnapura (Kalu Ganga) | 2.18 | 🟢 Normal | 0.148 | 🔺 Rising |
-| 2026-12-02 18:02:30 | Kalawellawa (Millakanda) (Kalu Ganga) | 3.14 | 🟢 Normal | 0.094 | 🔺 Rising |
-| 2026-12-02 18:02:14 | Kuda Oya (Kirindi Oya) | 1.58 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:02:08 | Thawalama (Gin Ganga) | 2.69 | 🟢 Normal | 0.101 | 🔺 Rising |
-| 2026-12-02 18:02:01 | Nawalapitiya (Mahaweli Ganga) | 2.50 | 🟢 Normal | 1.271 | 🔺 Rising |
-| 2026-12-02 18:01:47 | Moraketiya (Walawe Ganga) | 1.78 | 🟢 Normal | 0.021 | 🔺 Rising |
-| 2026-12-02 18:01:36 | Peradeniya (Mahaweli Ganga) | 2.84 | 🟢 Normal | 0.021 | 🔺 Rising |
-| 2026-12-02 18:01:17 | Siyambalanduwa (Heda Oya) | 0.76 | 🟢 Normal | 0.060 | 🔺 Rising |
-| 2026-12-02 18:00:17 | Wellawaya (Kirindi Oya) | 1.32 | 🟢 Normal | 0.020 | 🔺 Rising |
-| 2026-12-02 18:00:14 | Putupaula (Kalu Ganga) | 0.79 | 🟢 Normal | 0.052 | 🔺 Rising |
+| 2026-12-02 19:08:51 | Urawa (Nilwala Ganga) | 2.22 | 🟢 Normal | -0.061 |  |
+| 2026-12-02 19:08:35 | Thawalama (Gin Ganga) | 2.66 | 🟢 Normal | -0.027 |  |
+| 2026-12-02 19:08:34 | Rathnapura (Kalu Ganga) | 2.31 | 🟢 Normal | 0.118 | 🔺 Rising |
+| 2026-12-02 19:08:22 | Wellawaya (Kirindi Oya) | 1.36 | 🟢 Normal | 0.035 | 🔺 Rising |
+| 2026-12-02 19:07:35 | Kithulgala (Kelani Ganga) | 2.05 | 🟢 Normal | -0.019 |  |
+| 2026-12-02 19:07:14 | Norwood (Kelani Ganga) | 1.10 | 🟢 Normal | -0.038 |  |
+| 2026-12-02 19:06:51 | Manampitiya (Mahaweli Ganga) | 1.63 | 🟢 Normal | 0.029 | 🔺 Rising |
+| 2026-12-02 19:06:02 | Thanamalwila (Kirindi Oya) | 1.23 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:05:17 | Giriulla (Maha Oya) | 1.43 | 🟢 Normal | 0.051 | 🔺 Rising |
+| 2026-12-02 19:04:56 | Katharagama (Menik Ganga) | 0.33 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:04:44 | Glencourse (Kelani Ganga) | 11.12 | 🟢 Normal | 0.547 | 🔺 Rising |
+| 2026-12-02 19:04:33 | Nagalagam Street (Kelani Ganga) | 0.64 | 🟢 Normal | 0.065 | 🔺 Rising |
+| 2026-12-02 19:04:10 | Padiyathalawa (Maduru Oya) | 1.35 | 🟢 Normal | 0.332 | 🔺 Rising |
+| 2026-12-02 19:03:59 | Holombuwa (Kelani Ganga) | 1.34 | 🟢 Normal | 0.105 | 🔺 Rising |
+| 2026-12-02 19:03:25 | Moragaswewa (Deduru Oya) | 0.43 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:03:13 | Deraniyagala (Kelani Ganga) | 0.93 | 🟢 Normal | 0.063 | 🔺 Rising |
+| 2026-12-02 19:03:06 | Ellagawa (Kalu Ganga) | 5.96 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:03:04 | Nakkala (Kumbukkan Oya) | 1.01 | 🟢 Normal | -0.010 |  |
+| 2026-12-02 19:02:25 | Moraketiya (Walawe Ganga) | 1.80 | 🟢 Normal | 0.020 | 🔺 Rising |
+| 2026-12-02 19:02:18 | Hanwella (Kelani Ganga) | 1.85 | 🟢 Normal | 0.114 | 🔺 Rising |
+| 2026-12-02 19:02:17 | Horowpothana (Yan Oya) | 4.75 | 🟢 Normal | 0.388 | 🔺 Rising |
+| 2026-12-02 19:02:15 | Nawalapitiya (Mahaweli Ganga) | 2.40 | 🟢 Normal | -0.100 |  |
+| 2026-12-02 19:02:08 | Thaldena (Mahaweli Ganga) | 0.50 | 🟢 Normal | 0.041 | 🔺 Rising |
+| 2026-12-02 19:01:44 | Panadugama (Nilwala Ganga) | 5.02 | 🟡 Alert | 0.303 | 🔺 Rising |
+| 2026-12-02 19:01:23 | Dunamale (Aththanagalu Oya) | 2.00 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:01:19 | Yaka Wewa (Ma Oya) | 1.05 | 🟢 Normal | 0.153 | 🔺 Rising |
+| 2026-12-02 19:01:10 | Kuda Oya (Kirindi Oya) | 1.58 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:01:01 | Pitabeddara (Nilwala Ganga) | 2.67 | 🟢 Normal | 0.408 | 🔺 Rising |
+| 2026-12-02 19:00:53 | Magura (Kalu Ganga) | 4.39 | 🟡 Alert | 0.198 | 🔺 Rising |
+| 2026-12-02 19:00:17 | Siyambalanduwa (Heda Oya) | 0.82 | 🟢 Normal | 0.061 | 🔺 Rising |
+| 2026-12-02 18:38:20 | Thalgahagoda (Nilwala Ganga) | 1.08 | 🟢 Normal | 0.000 |  |
 
 ## Latest by Station
 
@@ -67,87 +60,67 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
-| 2026-12-02 18:03:21 | Magura (Kalu Ganga) | 4.20 | 🟡 Alert | 0.368 | 🔺 Rising |
-| 2026-12-02 18:02:01 | Nawalapitiya (Mahaweli Ganga) | 2.50 | 🟢 Normal | 1.271 | 🔺 Rising |
-| 2026-12-02 18:08:13 | Horowpothana (Yan Oya) | 4.40 | 🟢 Normal | 0.605 | 🔺 Rising |
-| 2026-12-02 18:05:27 | Glencourse (Kelani Ganga) | 10.58 | 🟢 Normal | 0.541 | 🔺 Rising |
-| 2026-12-02 18:04:20 | Panadugama (Nilwala Ganga) | 4.73 | 🟢 Normal | 0.401 | 🔺 Rising |
-| 2026-12-02 18:06:33 | Pitabeddara (Nilwala Ganga) | 2.30 | 🟢 Normal | 0.336 | 🔺 Rising |
-| 2026-12-02 18:03:05 | Kithulgala (Kelani Ganga) | 2.07 | 🟢 Normal | 0.219 | 🔺 Rising |
-| 2026-12-02 18:02:40 | Rathnapura (Kalu Ganga) | 2.18 | 🟢 Normal | 0.148 | 🔺 Rising |
+| 2026-12-02 19:01:44 | Panadugama (Nilwala Ganga) | 5.02 | 🟡 Alert | 0.303 | 🔺 Rising |
+| 2026-12-02 19:00:53 | Magura (Kalu Ganga) | 4.39 | 🟡 Alert | 0.198 | 🔺 Rising |
+| 2026-12-02 19:04:44 | Glencourse (Kelani Ganga) | 11.12 | 🟢 Normal | 0.547 | 🔺 Rising |
+| 2026-12-02 19:01:01 | Pitabeddara (Nilwala Ganga) | 2.67 | 🟢 Normal | 0.408 | 🔺 Rising |
+| 2026-12-02 19:02:17 | Horowpothana (Yan Oya) | 4.75 | 🟢 Normal | 0.388 | 🔺 Rising |
+| 2026-12-02 19:04:10 | Padiyathalawa (Maduru Oya) | 1.35 | 🟢 Normal | 0.332 | 🔺 Rising |
+| 2026-12-02 19:01:19 | Yaka Wewa (Ma Oya) | 1.05 | 🟢 Normal | 0.153 | 🔺 Rising |
 | 2026-12-02 18:06:29 | Baddegama (Gin Ganga) | 2.04 | 🟢 Normal | 0.131 | 🔺 Rising |
-| 2026-12-02 18:05:52 | Deraniyagala (Kelani Ganga) | 0.87 | 🟢 Normal | 0.119 | 🔺 Rising |
-| 2026-12-02 18:04:34 | Padiyathalawa (Maduru Oya) | 1.02 | 🟢 Normal | 0.119 | 🔺 Rising |
-| 2026-12-02 18:02:41 | Yaka Wewa (Ma Oya) | 0.90 | 🟢 Normal | 0.101 | 🔺 Rising |
-| 2026-12-02 18:02:08 | Thawalama (Gin Ganga) | 2.69 | 🟢 Normal | 0.101 | 🔺 Rising |
+| 2026-12-02 19:08:34 | Rathnapura (Kalu Ganga) | 2.31 | 🟢 Normal | 0.118 | 🔺 Rising |
+| 2026-12-02 19:02:18 | Hanwella (Kelani Ganga) | 1.85 | 🟢 Normal | 0.114 | 🔺 Rising |
+| 2026-12-02 19:03:59 | Holombuwa (Kelani Ganga) | 1.34 | 🟢 Normal | 0.105 | 🔺 Rising |
 | 2026-12-02 18:02:30 | Kalawellawa (Millakanda) (Kalu Ganga) | 3.14 | 🟢 Normal | 0.094 | 🔺 Rising |
-| 2026-12-02 18:06:47 | Holombuwa (Kelani Ganga) | 1.24 | 🟢 Normal | 0.083 | 🔺 Rising |
-| 2026-12-02 18:04:27 | Hanwella (Kelani Ganga) | 1.74 | 🟢 Normal | 0.079 | 🔺 Rising |
-| 2026-12-02 18:03:15 | Ellagawa (Kalu Ganga) | 5.96 | 🟢 Normal | 0.062 | 🔺 Rising |
-| 2026-12-02 18:01:17 | Siyambalanduwa (Heda Oya) | 0.76 | 🟢 Normal | 0.060 | 🔺 Rising |
+| 2026-12-02 19:04:33 | Nagalagam Street (Kelani Ganga) | 0.64 | 🟢 Normal | 0.065 | 🔺 Rising |
+| 2026-12-02 19:03:13 | Deraniyagala (Kelani Ganga) | 0.93 | 🟢 Normal | 0.063 | 🔺 Rising |
+| 2026-12-02 19:00:17 | Siyambalanduwa (Heda Oya) | 0.82 | 🟢 Normal | 0.061 | 🔺 Rising |
 | 2026-12-02 18:00:14 | Putupaula (Kalu Ganga) | 0.79 | 🟢 Normal | 0.052 | 🔺 Rising |
+| 2026-12-02 19:05:17 | Giriulla (Maha Oya) | 1.43 | 🟢 Normal | 0.051 | 🔺 Rising |
 | 2026-12-02 18:02:44 | Weraganthota (Mahaweli Ganga) | -1.90 | 🟢 Normal | 0.049 | 🔺 Rising |
-| 2026-12-02 18:06:05 | Giriulla (Maha Oya) | 1.38 | 🟢 Normal | 0.039 | 🔺 Rising |
-| 2026-12-02 17:08:12 | Dunamale (Aththanagalu Oya) | 1.94 | 🟢 Normal | 0.039 | 🔺 Rising |
-| 2026-12-02 18:07:51 | Nagalagam Street (Kelani Ganga) | 0.58 | 🟢 Normal | 0.030 | 🔺 Rising |
-| 2026-12-02 18:01:47 | Moraketiya (Walawe Ganga) | 1.78 | 🟢 Normal | 0.021 | 🔺 Rising |
+| 2026-12-02 19:02:08 | Thaldena (Mahaweli Ganga) | 0.50 | 🟢 Normal | 0.041 | 🔺 Rising |
+| 2026-12-02 19:08:22 | Wellawaya (Kirindi Oya) | 1.36 | 🟢 Normal | 0.035 | 🔺 Rising |
+| 2026-12-02 19:06:51 | Manampitiya (Mahaweli Ganga) | 1.63 | 🟢 Normal | 0.029 | 🔺 Rising |
 | 2026-12-02 18:01:36 | Peradeniya (Mahaweli Ganga) | 2.84 | 🟢 Normal | 0.021 | 🔺 Rising |
-| 2026-12-02 18:00:17 | Wellawaya (Kirindi Oya) | 1.32 | 🟢 Normal | 0.020 | 🔺 Rising |
-| 2026-12-02 18:04:58 | Manampitiya (Mahaweli Ganga) | 1.60 | 🟢 Normal | 0.020 | 🔺 Rising |
-| 2026-12-02 18:09:23 | Urawa (Nilwala Ganga) | 2.28 | 🟢 Normal | 0.011 | 🔺 Rising |
+| 2026-12-02 19:02:25 | Moraketiya (Walawe Ganga) | 1.80 | 🟢 Normal | 0.020 | 🔺 Rising |
 | 2026-12-02 18:06:05 | Badalgama (Maha Oya) | 2.62 | 🟢 Normal | 0.010 | 🔺 Rising |
-| 2026-12-02 18:03:23 | Nakkala (Kumbukkan Oya) | 1.02 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:03:25 | Moragaswewa (Deduru Oya) | 0.43 | 🟢 Normal | 0.000 |  |
 | 2026-12-02 18:09:41 | Galgamuwa (Mee Oya) | 0.29 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:03:21 | Thaldena (Mahaweli Ganga) | 0.46 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:04:02 | Katharagama (Menik Ganga) | 0.33 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:05:38 | Thalgahagoda (Nilwala Ganga) | 1.08 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:02:14 | Kuda Oya (Kirindi Oya) | 1.58 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:03:58 | Thanamalwila (Kirindi Oya) | 1.23 | 🟢 Normal | 0.000 |  |
-| 2026-12-02 18:03:36 | Moragaswewa (Deduru Oya) | 0.43 | 🟢 Normal | -0.010 |  |
+| 2026-12-02 19:03:06 | Ellagawa (Kalu Ganga) | 5.96 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:01:23 | Dunamale (Aththanagalu Oya) | 2.00 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:04:56 | Katharagama (Menik Ganga) | 0.33 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 18:38:20 | Thalgahagoda (Nilwala Ganga) | 1.08 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:01:10 | Kuda Oya (Kirindi Oya) | 1.58 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:06:02 | Thanamalwila (Kirindi Oya) | 1.23 | 🟢 Normal | 0.000 |  |
+| 2026-12-02 19:03:04 | Nakkala (Kumbukkan Oya) | 1.01 | 🟢 Normal | -0.010 |  |
+| 2026-12-02 19:07:35 | Kithulgala (Kelani Ganga) | 2.05 | 🟢 Normal | -0.019 |  |
+| 2026-12-02 19:08:35 | Thawalama (Gin Ganga) | 2.66 | 🟢 Normal | -0.027 |  |
 | 2026-12-02 18:09:59 | Thanthirimale (Malwathu Oya) | 1.50 | 🟢 Normal | -0.035 |  |
-| 2026-12-02 18:04:35 | Norwood (Kelani Ganga) | 1.14 | 🟢 Normal | -0.098 |  |
+| 2026-12-02 19:07:14 | Norwood (Kelani Ganga) | 1.10 | 🟢 Normal | -0.038 |  |
+| 2026-12-02 19:08:51 | Urawa (Nilwala Ganga) | 2.22 | 🟢 Normal | -0.061 |  |
+| 2026-12-02 19:02:15 | Nawalapitiya (Mahaweli Ganga) | 2.40 | 🟢 Normal | -0.100 |  |
 
 ## River Water Level Charts by Station
-
-### Magura (Kalu Ganga)
-
-![Magura](images/stations/magura.png)
-
-### Nawalapitiya (Mahaweli Ganga)
-
-![Nawalapitiya](images/stations/nawalapitiya.png)
-
-### Horowpothana (Yan Oya)
-
-![Horowpothana](images/stations/horowpothana.png)
-
-### Glencourse (Kelani Ganga)
-
-![Glencourse](images/stations/glencourse.png)
 
 ### Panadugama (Nilwala Ganga)
 
 ![Panadugama](images/stations/panadugama.png)
 
+### Magura (Kalu Ganga)
+
+![Magura](images/stations/magura.png)
+
+### Glencourse (Kelani Ganga)
+
+![Glencourse](images/stations/glencourse.png)
+
 ### Pitabeddara (Nilwala Ganga)
 
 ![Pitabeddara](images/stations/pitabeddara.png)
 
-### Kithulgala (Kelani Ganga)
+### Horowpothana (Yan Oya)
 
-![Kithulgala](images/stations/kithulgala.png)
-
-### Rathnapura (Kalu Ganga)
-
-![Rathnapura](images/stations/rathnapura.png)
-
-### Baddegama (Gin Ganga)
-
-![Baddegama](images/stations/baddegama.png)
-
-### Deraniyagala (Kelani Ganga)
-
-![Deraniyagala](images/stations/deraniyagala.png)
+![Horowpothana](images/stations/horowpothana.png)
 
 ### Padiyathalawa (Maduru Oya)
 
@@ -157,25 +130,33 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ![Yaka Wewa](images/stations/yaka-wewa.png)
 
-### Thawalama (Gin Ganga)
+### Baddegama (Gin Ganga)
 
-![Thawalama](images/stations/thawalama.png)
+![Baddegama](images/stations/baddegama.png)
 
-### Kalawellawa (Millakanda) (Kalu Ganga)
+### Rathnapura (Kalu Ganga)
 
-![Kalawellawa (Millakanda)](images/stations/kalawellawa-(millakanda).png)
-
-### Holombuwa (Kelani Ganga)
-
-![Holombuwa](images/stations/holombuwa.png)
+![Rathnapura](images/stations/rathnapura.png)
 
 ### Hanwella (Kelani Ganga)
 
 ![Hanwella](images/stations/hanwella.png)
 
-### Ellagawa (Kalu Ganga)
+### Holombuwa (Kelani Ganga)
 
-![Ellagawa](images/stations/ellagawa.png)
+![Holombuwa](images/stations/holombuwa.png)
+
+### Kalawellawa (Millakanda) (Kalu Ganga)
+
+![Kalawellawa (Millakanda)](images/stations/kalawellawa-(millakanda).png)
+
+### Nagalagam Street (Kelani Ganga)
+
+![Nagalagam Street](images/stations/nagalagam-street.png)
+
+### Deraniyagala (Kelani Ganga)
+
+![Deraniyagala](images/stations/deraniyagala.png)
 
 ### Siyambalanduwa (Heda Oya)
 
@@ -185,29 +166,17 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ![Putupaula](images/stations/putupaula.png)
 
-### Weraganthota (Mahaweli Ganga)
-
-![Weraganthota](images/stations/weraganthota.png)
-
 ### Giriulla (Maha Oya)
 
 ![Giriulla](images/stations/giriulla.png)
 
-### Dunamale (Aththanagalu Oya)
+### Weraganthota (Mahaweli Ganga)
 
-![Dunamale](images/stations/dunamale.png)
+![Weraganthota](images/stations/weraganthota.png)
 
-### Nagalagam Street (Kelani Ganga)
+### Thaldena (Mahaweli Ganga)
 
-![Nagalagam Street](images/stations/nagalagam-street.png)
-
-### Moraketiya (Walawe Ganga)
-
-![Moraketiya](images/stations/moraketiya.png)
-
-### Peradeniya (Mahaweli Ganga)
-
-![Peradeniya](images/stations/peradeniya.png)
+![Thaldena](images/stations/thaldena.png)
 
 ### Wellawaya (Kirindi Oya)
 
@@ -217,25 +186,33 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ![Manampitiya](images/stations/manampitiya.png)
 
-### Urawa (Nilwala Ganga)
+### Peradeniya (Mahaweli Ganga)
 
-![Urawa](images/stations/urawa.png)
+![Peradeniya](images/stations/peradeniya.png)
+
+### Moraketiya (Walawe Ganga)
+
+![Moraketiya](images/stations/moraketiya.png)
 
 ### Badalgama (Maha Oya)
 
 ![Badalgama](images/stations/badalgama.png)
 
-### Nakkala (Kumbukkan Oya)
+### Moragaswewa (Deduru Oya)
 
-![Nakkala](images/stations/nakkala.png)
+![Moragaswewa](images/stations/moragaswewa.png)
 
 ### Galgamuwa (Mee Oya)
 
 ![Galgamuwa](images/stations/galgamuwa.png)
 
-### Thaldena (Mahaweli Ganga)
+### Ellagawa (Kalu Ganga)
 
-![Thaldena](images/stations/thaldena.png)
+![Ellagawa](images/stations/ellagawa.png)
+
+### Dunamale (Aththanagalu Oya)
+
+![Dunamale](images/stations/dunamale.png)
 
 ### Katharagama (Menik Ganga)
 
@@ -253,9 +230,17 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ![Thanamalwila](images/stations/thanamalwila.png)
 
-### Moragaswewa (Deduru Oya)
+### Nakkala (Kumbukkan Oya)
 
-![Moragaswewa](images/stations/moragaswewa.png)
+![Nakkala](images/stations/nakkala.png)
+
+### Kithulgala (Kelani Ganga)
+
+![Kithulgala](images/stations/kithulgala.png)
+
+### Thawalama (Gin Ganga)
+
+![Thawalama](images/stations/thawalama.png)
 
 ### Thanthirimale (Malwathu Oya)
 
@@ -264,6 +249,14 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 ### Norwood (Kelani Ganga)
 
 ![Norwood](images/stations/norwood.png)
+
+### Urawa (Nilwala Ganga)
+
+![Urawa](images/stations/urawa.png)
+
+### Nawalapitiya (Mahaweli Ganga)
+
+![Nawalapitiya](images/stations/nawalapitiya.png)
 
 ![Maintainer](https://img.shields.io/badge/maintainer-nuuuwan-red)
 ![MadeWith](https://img.shields.io/badge/made_with-python-blue)
