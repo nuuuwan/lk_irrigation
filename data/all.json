@@ -1,5 +1,45 @@
 [
   {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1796227216,
+    "water_level_m": 3.0
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1796227160,
+    "water_level_m": 2.8
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1796225992,
+    "water_level_m": 2.67
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1796225990,
+    "water_level_m": 2.29
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1796225935,
+    "water_level_m": 2.27
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1796225893,
+    "water_level_m": 2.08
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1796225875,
+    "water_level_m": 4.84
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1796225865,
+    "water_level_m": 5.23
+  },
+  {
     "station_name": "Padiyathalawa",
     "time_ut": 1796225795,
     "water_level_m": 1.1
