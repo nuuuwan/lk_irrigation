@@ -1,5 +1,35 @@
 [
   {
+    "station_name": "Norwood",
+    "time_ut": 1796176275,
+    "water_level_m": 0.78
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796176132,
+    "water_level_m": 1.91
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1796176076,
+    "water_level_m": 2.35
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1796175966,
+    "water_level_m": 4.18
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1796175960,
+    "water_level_m": 1.16
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1796175949,
+    "water_level_m": 0.42
+  },
+  {
     "station_name": "Galgamuwa",
     "time_ut": 1796175775,
     "water_level_m": 0.27
