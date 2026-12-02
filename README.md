@@ -1,11 +1,11 @@
 # lk_irrigation 🇱🇰
 
 ![Status: Live](https://img.shields.io/badge/status-live-brightgreen)
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_15:09:06-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_15:18:16-green)
 
 Realtime Data about *River Water Levels* in Sri Lanka, from the [Irrigation Deptartment](https://www.irrigation.gov.lk)'s [Hydrology and Disaster Management](https://www.irrigation.gov.lk/web/index.php?option=com_content&view=article&id=27&Itemid=128&lang=en) Division.
 
-- [Complete Dataset](data/rwlds) with **331,650 measurements** from **39** stations.
+- [Complete Dataset](data/rwlds) with **331,652 measurements** from **39** stations.
 - [Scrape and load logic](src/lk_irrigation/rwld/RiverWaterLevelDataLoadMixin.py)
 - [Original Data source](https://www.arcgis.com/apps/dashboards/2cffe83c9ff5497d97375498bdf3ff38)
 
@@ -18,10 +18,12 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **37** measurements in the last **1 hour**.*
+*There were **39** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
+| 2026-12-02 15:18:16 | Baddegama (Gin Ganga) | 1.75 | 🟢 Normal | 0.090 | 🔺 Rising |
+| 2026-12-02 15:10:45 | Urawa (Nilwala Ganga) | 1.58 | 🟢 Normal | 0.593 | 🔺 Rising |
 | 2026-12-02 15:09:06 | Dunamale (Aththanagalu Oya) | 1.90 | 🟢 Normal | 0.000 |  |
 | 2026-12-02 15:08:16 | Glencourse (Kelani Ganga) | 9.81 | 🟢 Normal | 0.029 | 🔺 Rising |
 | 2026-12-02 15:07:59 | Panadugama (Nilwala Ganga) | 4.18 | 🟢 Normal | 0.028 | 🔺 Rising |
@@ -67,13 +69,14 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
 | 2026-12-02 15:05:42 | Magura (Kalu Ganga) | 2.91 | 🟢 Normal | 1.199 | 🔺 Rising |
+| 2026-12-02 15:10:45 | Urawa (Nilwala Ganga) | 1.58 | 🟢 Normal | 0.593 | 🔺 Rising |
 | 2026-12-02 15:00:38 | Pitabeddara (Nilwala Ganga) | 1.80 | 🟢 Normal | 0.432 | 🔺 Rising |
 | 2026-12-02 15:06:00 | Norwood (Kelani Ganga) | 1.46 | 🟢 Normal | 0.291 | 🔺 Rising |
 | 2026-12-02 15:04:28 | Horowpothana (Yan Oya) | 2.36 | 🟢 Normal | 0.141 | 🔺 Rising |
 | 2026-12-02 15:07:42 | Ellagawa (Kalu Ganga) | 5.80 | 🟢 Normal | 0.139 | 🔺 Rising |
 | 2026-12-02 15:03:20 | Thawalama (Gin Ganga) | 2.09 | 🟢 Normal | 0.110 | 🔺 Rising |
 | 2026-12-02 15:04:41 | Deraniyagala (Kelani Ganga) | 0.61 | 🟢 Normal | 0.091 | 🔺 Rising |
-| 2026-12-02 14:11:57 | Baddegama (Gin Ganga) | 1.65 | 🟢 Normal | 0.089 | 🔺 Rising |
+| 2026-12-02 15:18:16 | Baddegama (Gin Ganga) | 1.75 | 🟢 Normal | 0.090 | 🔺 Rising |
 | 2026-12-02 15:02:20 | Yaka Wewa (Ma Oya) | 0.70 | 🟢 Normal | 0.050 | 🔺 Rising |
 | 2026-12-02 15:04:49 | Kalawellawa (Millakanda) (Kalu Ganga) | 2.92 | 🟢 Normal | 0.050 | 🔺 Rising |
 | 2026-12-02 15:02:23 | Padiyathalawa (Maduru Oya) | 0.48 | 🟢 Normal | 0.045 | 🔺 Rising |
@@ -101,7 +104,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-02 15:06:15 | Thanamalwila (Kirindi Oya) | 1.23 | 🟢 Normal | 0.000 |  |
 | 2026-12-02 15:05:02 | Moraketiya (Walawe Ganga) | 1.73 | 🟢 Normal | -0.010 |  |
 | 2026-12-02 15:04:53 | Putupaula (Kalu Ganga) | 0.65 | 🟢 Normal | -0.019 |  |
-| 2026-12-02 14:07:02 | Urawa (Nilwala Ganga) | 0.95 | 🟢 Normal | -0.022 |  |
 | 2026-12-02 15:05:50 | Rathnapura (Kalu Ganga) | 1.83 | 🟢 Normal | -0.038 |  |
 | 2026-12-02 15:05:47 | Katharagama (Menik Ganga) | 0.37 | 🟢 Normal | -0.046 |  |
 | 2026-12-02 15:01:50 | Thaldena (Mahaweli Ganga) | 0.44 | 🟢 Normal | -0.314 |  |
@@ -111,6 +113,10 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 ### Magura (Kalu Ganga)
 
 ![Magura](images/stations/magura.png)
+
+### Urawa (Nilwala Ganga)
+
+![Urawa](images/stations/urawa.png)
 
 ### Pitabeddara (Nilwala Ganga)
 
@@ -247,10 +253,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 ### Putupaula (Kalu Ganga)
 
 ![Putupaula](images/stations/putupaula.png)
-
-### Urawa (Nilwala Ganga)
-
-![Urawa](images/stations/urawa.png)
 
 ### Rathnapura (Kalu Ganga)
 
