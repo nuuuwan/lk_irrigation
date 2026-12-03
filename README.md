@@ -1,11 +1,11 @@
 # lk_irrigation 🇱🇰
 
 ![Status: Live](https://img.shields.io/badge/status-live-brightgreen)
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--03_08:12:51-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--03_08:28:01-green)
 
 Realtime Data about *River Water Levels* in Sri Lanka, from the [Irrigation Deptartment](https://www.irrigation.gov.lk)'s [Hydrology and Disaster Management](https://www.irrigation.gov.lk/web/index.php?option=com_content&view=article&id=27&Itemid=128&lang=en) Division.
 
-- [Complete Dataset](data/rwlds) with **332,259 measurements** from **39** stations.
+- [Complete Dataset](data/rwlds) with **332,263 measurements** from **39** stations.
 - [Scrape and load logic](src/lk_irrigation/rwld/RiverWaterLevelDataLoadMixin.py)
 - [Original Data source](https://www.arcgis.com/apps/dashboards/2cffe83c9ff5497d97375498bdf3ff38)
 
@@ -18,10 +18,14 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **38** measurements in the last **1 hour**.*
+*There were **41** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
+| 2026-12-03 08:28:01 | Urawa (Nilwala Ganga) | 1.04 | 🟢 Normal | -0.041 |  |
+| 2026-12-03 08:16:28 | Norwood (Kelani Ganga) | 0.88 | 🟢 Normal | 0.000 |  |
+| 2026-12-03 08:16:27 | Norwood (Kelani Ganga) | 0.88 | 🟢 Normal | 0.000 |  |
+| 2026-12-03 08:15:12 | Holombuwa (Kelani Ganga) | 0.95 | 🟢 Normal | -0.018 |  |
 | 2026-12-03 08:12:51 | Nakkala (Kumbukkan Oya) | 0.91 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 08:11:59 | Peradeniya (Mahaweli Ganga) | 2.62 | 🟢 Normal | -0.028 |  |
 | 2026-12-03 08:10:05 | Horowpothana (Yan Oya) | 4.72 | 🟢 Normal | -0.009 |  |
@@ -59,7 +63,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-03 08:00:42 | Nagalagam Street (Kelani Ganga) | 0.72 | 🟢 Normal | 0.031 | 🔺 Rising |
 | 2026-12-03 08:00:06 | Nakkala (Kumbukkan Oya) | 0.91 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 07:53:02 | Panadugama (Nilwala Ganga) | 5.21 | 🟡 Alert | -0.182 |  |
-| 2026-12-03 07:32:50 | Padiyathalawa (Maduru Oya) | 1.09 | 🟢 Normal | -0.020 |  |
 
 ## Latest by Station
 
@@ -84,7 +87,7 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-03 08:01:59 | Wellawaya (Kirindi Oya) | 1.39 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 08:12:51 | Nakkala (Kumbukkan Oya) | 0.91 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 08:03:57 | Moragaswewa (Deduru Oya) | 0.42 | 🟢 Normal | 0.000 |  |
-| 2026-12-03 07:08:19 | Norwood (Kelani Ganga) | 0.89 | 🟢 Normal | 0.000 |  |
+| 2026-12-03 08:16:28 | Norwood (Kelani Ganga) | 0.88 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 08:02:39 | Deraniyagala (Kelani Ganga) | 0.63 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 08:02:34 | Baddegama (Gin Ganga) | 2.68 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 08:03:36 | Katharagama (Menik Ganga) | 0.32 | 🟢 Normal | 0.000 |  |
@@ -92,11 +95,11 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-03 08:03:37 | Siyambalanduwa (Heda Oya) | 0.70 | 🟢 Normal | -0.005 |  |
 | 2026-12-03 08:10:05 | Horowpothana (Yan Oya) | 4.72 | 🟢 Normal | -0.009 |  |
 | 2026-12-03 08:05:02 | Moraketiya (Walawe Ganga) | 1.80 | 🟢 Normal | -0.010 |  |
+| 2026-12-03 08:15:12 | Holombuwa (Kelani Ganga) | 0.95 | 🟢 Normal | -0.018 |  |
 | 2026-12-03 08:06:09 | Nawalapitiya (Mahaweli Ganga) | 1.25 | 🟢 Normal | -0.018 |  |
 | 2026-12-03 08:02:38 | Padiyathalawa (Maduru Oya) | 1.08 | 🟢 Normal | -0.020 |  |
 | 2026-12-03 08:11:59 | Peradeniya (Mahaweli Ganga) | 2.62 | 🟢 Normal | -0.028 |  |
-| 2026-12-03 07:08:06 | Holombuwa (Kelani Ganga) | 0.97 | 🟢 Normal | -0.049 |  |
-| 2026-12-03 07:15:23 | Urawa (Nilwala Ganga) | 1.09 | 🟢 Normal | -0.055 |  |
+| 2026-12-03 08:28:01 | Urawa (Nilwala Ganga) | 1.04 | 🟢 Normal | -0.041 |  |
 | 2026-12-03 08:03:24 | Hanwella (Kelani Ganga) | 3.33 | 🟢 Normal | -0.090 |  |
 | 2026-12-03 08:04:49 | Rathnapura (Kalu Ganga) | 2.21 | 🟢 Normal | -0.108 |  |
 | 2026-12-03 08:05:05 | Thawalama (Gin Ganga) | 2.19 | 🟢 Normal | -0.118 |  |
@@ -209,6 +212,10 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ![Moraketiya](images/stations/moraketiya.png)
 
+### Holombuwa (Kelani Ganga)
+
+![Holombuwa](images/stations/holombuwa.png)
+
 ### Nawalapitiya (Mahaweli Ganga)
 
 ![Nawalapitiya](images/stations/nawalapitiya.png)
@@ -220,10 +227,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 ### Peradeniya (Mahaweli Ganga)
 
 ![Peradeniya](images/stations/peradeniya.png)
-
-### Holombuwa (Kelani Ganga)
-
-![Holombuwa](images/stations/holombuwa.png)
 
 ### Urawa (Nilwala Ganga)
 
