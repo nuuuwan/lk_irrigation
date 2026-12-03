@@ -1,5 +1,20 @@
 [
   {
+    "station_name": "Magura",
+    "time_ut": 1796323590,
+    "water_level_m": 4.87
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796323589,
+    "water_level_m": 4.75
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1796323457,
+    "water_level_m": 1.66
+  },
+  {
     "station_name": "Nawalapitiya",
     "time_ut": 1796323274,
     "water_level_m": 1.36

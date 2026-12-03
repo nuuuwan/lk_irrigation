@@ -1,11 +1,11 @@
 # lk_irrigation 🇱🇰
 
 ![Status: Live](https://img.shields.io/badge/status-live-brightgreen)
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--04_00:11:14-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--04_00:16:30-green)
 
 Realtime Data about *River Water Levels* in Sri Lanka, from the [Irrigation Deptartment](https://www.irrigation.gov.lk)'s [Hydrology and Disaster Management](https://www.irrigation.gov.lk/web/index.php?option=com_content&view=article&id=27&Itemid=128&lang=en) Division.
 
-- [Complete Dataset](data/rwlds) with **332,873 measurements** from **39** stations.
+- [Complete Dataset](data/rwlds) with **332,876 measurements** from **39** stations.
 - [Scrape and load logic](src/lk_irrigation/rwld/RiverWaterLevelDataLoadMixin.py)
 - [Original Data source](https://www.arcgis.com/apps/dashboards/2cffe83c9ff5497d97375498bdf3ff38)
 
@@ -18,10 +18,13 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **33** measurements in the last **1 hour**.*
+*There were **35** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
+| 2026-12-04 00:16:30 | Magura (Kalu Ganga) | 4.87 | 🟡 Alert | 432.000 | 🔺 Rising |
+| 2026-12-04 00:16:29 | Magura (Kalu Ganga) | 4.75 | 🟡 Alert | 432.000 | 🔺 Rising |
+| 2026-12-04 00:14:17 | Putupaula (Kalu Ganga) | 1.66 | 🟢 Normal | 0.192 | 🔺 Rising |
 | 2026-12-04 00:11:14 | Nawalapitiya (Mahaweli Ganga) | 1.36 | 🟢 Normal | -0.021 |  |
 | 2026-12-04 00:10:42 | Dunamale (Aththanagalu Oya) | 3.20 | 🟢 Normal | 0.000 |  |
 | 2026-12-04 00:10:40 | Badalgama (Maha Oya) | 3.27 | 🟢 Normal | -0.017 |  |
@@ -54,7 +57,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-04 00:01:31 | Moragaswewa (Deduru Oya) | 1.37 | 🟢 Normal | 0.142 | 🔺 Rising |
 | 2026-12-04 00:01:13 | Baddegama (Gin Ganga) | 2.71 | 🟢 Normal | 0.077 | 🔺 Rising |
 | 2026-12-04 00:01:05 | Peradeniya (Mahaweli Ganga) | 2.73 | 🟢 Normal | -0.010 |  |
-| 2026-12-03 23:51:38 | Panadugama (Nilwala Ganga) | 5.39 | 🟡 Alert | -0.214 |  |
 
 ## Latest by Station
 
@@ -62,11 +64,11 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
-| 2026-12-03 22:04:50 | Magura (Kalu Ganga) | 4.48 | 🟡 Alert | 0.349 | 🔺 Rising |
+| 2026-12-04 00:16:30 | Magura (Kalu Ganga) | 4.87 | 🟡 Alert | 432.000 | 🔺 Rising |
 | 2026-12-04 00:04:34 | Thalgahagoda (Nilwala Ganga) | 1.45 | 🟡 Alert | 0.000 |  |
 | 2026-12-04 00:02:50 | Panadugama (Nilwala Ganga) | 5.35 | 🟡 Alert | -0.214 |  |
 | 2026-12-04 00:02:34 | Thawalama (Gin Ganga) | 4.25 | 🟡 Alert | -0.518 |  |
-| 2026-12-03 23:08:36 | Putupaula (Kalu Ganga) | 1.45 | 🟢 Normal | 0.152 | 🔺 Rising |
+| 2026-12-04 00:14:17 | Putupaula (Kalu Ganga) | 1.66 | 🟢 Normal | 0.192 | 🔺 Rising |
 | 2026-12-04 00:01:31 | Moragaswewa (Deduru Oya) | 1.37 | 🟢 Normal | 0.142 | 🔺 Rising |
 | 2026-12-04 00:03:54 | Giriulla (Maha Oya) | 2.28 | 🟢 Normal | 0.107 | 🔺 Rising |
 | 2026-12-04 00:01:13 | Baddegama (Gin Ganga) | 2.71 | 🟢 Normal | 0.077 | 🔺 Rising |
