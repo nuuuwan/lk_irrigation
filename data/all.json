@@ -1,5 +1,30 @@
 [
   {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1796295198,
+    "water_level_m": 1.38
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796295114,
+    "water_level_m": 1.66
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1796294603,
+    "water_level_m": 0.88
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1796294542,
+    "water_level_m": 2.25
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796294398,
+    "water_level_m": 2.57
+  },
+  {
     "station_name": "Kithulgala",
     "time_ut": 1796294327,
     "water_level_m": 1.76
