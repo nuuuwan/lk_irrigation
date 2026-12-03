@@ -1,5 +1,110 @@
 [
   {
+    "station_name": "Badalgama",
+    "time_ut": 1796333671,
+    "water_level_m": 3.23
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1796333670,
+    "water_level_m": 5.1
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796333663,
+    "water_level_m": 1.63
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1796333661,
+    "water_level_m": 1.84
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1796333654,
+    "water_level_m": 1.28
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1796333642,
+    "water_level_m": 1.6
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1796333631,
+    "water_level_m": 5.09
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1796333629,
+    "water_level_m": 1.48
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1796333628,
+    "water_level_m": 0.76
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1796333619,
+    "water_level_m": 0.83
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1796333595,
+    "water_level_m": 2.18
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1796333588,
+    "water_level_m": 1.69
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1796333559,
+    "water_level_m": 5.6
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796333546,
+    "water_level_m": 2.58
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796333526,
+    "water_level_m": 1.58
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796333525,
+    "water_level_m": 10.89
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1796333502,
+    "water_level_m": 3.87
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1796333501,
+    "water_level_m": 3.9
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1796333474,
+    "water_level_m": 5.73
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1796333468,
+    "water_level_m": 5.19
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1796332227,
+    "water_level_m": 1.55
+  },
+  {
     "station_name": "Pitabeddara",
     "time_ut": 1796331631,
     "water_level_m": 1.65
