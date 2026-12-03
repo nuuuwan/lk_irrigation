@@ -1,11 +1,11 @@
 # lk_irrigation 🇱🇰
 
 ![Status: Live](https://img.shields.io/badge/status-live-brightgreen)
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--03_18:13:00-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--03_18:33:02-green)
 
 Realtime Data about *River Water Levels* in Sri Lanka, from the [Irrigation Deptartment](https://www.irrigation.gov.lk)'s [Hydrology and Disaster Management](https://www.irrigation.gov.lk/web/index.php?option=com_content&view=article&id=27&Itemid=128&lang=en) Division.
 
-- [Complete Dataset](data/rwlds) with **332,662 measurements** from **39** stations.
+- [Complete Dataset](data/rwlds) with **332,663 measurements** from **39** stations.
 - [Scrape and load logic](src/lk_irrigation/rwld/RiverWaterLevelDataLoadMixin.py)
 - [Original Data source](https://www.arcgis.com/apps/dashboards/2cffe83c9ff5497d97375498bdf3ff38)
 
@@ -18,11 +18,12 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **39** measurements in the last **1 hour**.*
+*There were **40** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
-| 2026-12-03 18:13:00 | Panadugama (Nilwala Ganga) | 4.98 | 🟢 Normal | 0.128 | 🔺 Rising |
+| 2026-12-03 18:33:02 | Panadugama (Nilwala Ganga) | 4.98 | 🟢 Normal | 0.000 |  |
+| 2026-12-03 18:13:00 | Panadugama (Nilwala Ganga) | 4.98 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 18:10:01 | Thawalama (Gin Ganga) | 2.38 | 🟢 Normal | 0.121 | 🔺 Rising |
 | 2026-12-03 18:08:13 | Holombuwa (Kelani Ganga) | 0.90 | 🟢 Normal | 0.040 | 🔺 Rising |
 | 2026-12-03 18:06:31 | Thalgahagoda (Nilwala Ganga) | 1.40 | 🟡 Alert | 0.010 | 🔺 Rising |
@@ -73,7 +74,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-03 18:04:28 | Padiyathalawa (Maduru Oya) | 1.94 | 🟢 Normal | 0.418 | 🔺 Rising |
 | 2026-12-03 17:25:00 | Magura (Kalu Ganga) | 2.97 | 🟢 Normal | 0.320 | 🔺 Rising |
 | 2026-12-03 18:01:36 | Siyambalanduwa (Heda Oya) | 0.88 | 🟢 Normal | 0.133 | 🔺 Rising |
-| 2026-12-03 18:13:00 | Panadugama (Nilwala Ganga) | 4.98 | 🟢 Normal | 0.128 | 🔺 Rising |
 | 2026-12-03 18:10:01 | Thawalama (Gin Ganga) | 2.38 | 🟢 Normal | 0.121 | 🔺 Rising |
 | 2026-12-03 18:03:36 | Peradeniya (Mahaweli Ganga) | 2.60 | 🟢 Normal | 0.103 | 🔺 Rising |
 | 2026-12-03 18:02:47 | Ellagawa (Kalu Ganga) | 5.88 | 🟢 Normal | 0.082 | 🔺 Rising |
@@ -90,6 +90,7 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-03 18:04:29 | Moragaswewa (Deduru Oya) | 0.44 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 18:02:35 | Nawalapitiya (Mahaweli Ganga) | 1.19 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 18:04:44 | Galgamuwa (Mee Oya) | 0.39 | 🟢 Normal | 0.000 |  |
+| 2026-12-03 18:33:02 | Panadugama (Nilwala Ganga) | 4.98 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 18:00:44 | Nagalagam Street (Kelani Ganga) | 0.46 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 18:01:41 | Moraketiya (Walawe Ganga) | 1.19 | 🟢 Normal | 0.000 |  |
 | 2026-12-03 18:03:54 | Manampitiya (Mahaweli Ganga) | 1.94 | 🟢 Normal | 0.000 |  |
@@ -129,10 +130,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 ### Siyambalanduwa (Heda Oya)
 
 ![Siyambalanduwa](images/stations/siyambalanduwa.png)
-
-### Panadugama (Nilwala Ganga)
-
-![Panadugama](images/stations/panadugama.png)
 
 ### Thawalama (Gin Ganga)
 
@@ -197,6 +194,10 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 ### Galgamuwa (Mee Oya)
 
 ![Galgamuwa](images/stations/galgamuwa.png)
+
+### Panadugama (Nilwala Ganga)
+
+![Panadugama](images/stations/panadugama.png)
 
 ### Nagalagam Street (Kelani Ganga)
 
