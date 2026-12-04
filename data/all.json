@@ -1,5 +1,50 @@
 [
   {
+    "station_name": "Katharagama",
+    "time_ut": 1796352430,
+    "water_level_m": -0.03
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1796352243,
+    "water_level_m": 1.0
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1796352195,
+    "water_level_m": 5.08
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1796352122,
+    "water_level_m": 1.53
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1796352000,
+    "water_level_m": 3.24
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796351973,
+    "water_level_m": 5.45
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796351893,
+    "water_level_m": 10.54
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1796351797,
+    "water_level_m": 3.05
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1796351795,
+    "water_level_m": 0.67
+  },
+  {
     "station_name": "Galgamuwa",
     "time_ut": 1796351718,
     "water_level_m": 0.62
