@@ -1,5 +1,90 @@
 [
   {
+    "station_name": "Katharagama",
+    "time_ut": 1796358798,
+    "water_level_m": -0.05
+  },
+  {
+    "station_name": "Galgamuwa",
+    "time_ut": 1796358786,
+    "water_level_m": 0.64
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1796358776,
+    "water_level_m": 2.64
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1796358775,
+    "water_level_m": 2.86
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796358762,
+    "water_level_m": 1.77
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1796358761,
+    "water_level_m": 1.74
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1796358749,
+    "water_level_m": 5.26
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796358726,
+    "water_level_m": 2.25
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1796358695,
+    "water_level_m": 1.91
+  },
+  {
+    "station_name": "Weraganthota",
+    "time_ut": 1796358693,
+    "water_level_m": -1.74
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796358688,
+    "water_level_m": 10.34
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1796358684,
+    "water_level_m": 1.23
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1796358682,
+    "water_level_m": 1.1
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796358678,
+    "water_level_m": 1.63
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1796358639,
+    "water_level_m": 0.98
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1796358619,
+    "water_level_m": 1.4
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1796358606,
+    "water_level_m": 1.03
+  },
+  {
     "station_name": "Thawalama",
     "time_ut": 1796356570,
     "water_level_m": 2.08
