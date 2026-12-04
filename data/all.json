@@ -1,5 +1,65 @@
 [
   {
+    "station_name": "Dunamale",
+    "time_ut": 1796394763,
+    "water_level_m": 2.38
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1796394757,
+    "water_level_m": 1.35
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796394751,
+    "water_level_m": 2.35
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796394747,
+    "water_level_m": 9.98
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1796394738,
+    "water_level_m": 2.54
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796394730,
+    "water_level_m": 1.6
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796394726,
+    "water_level_m": 2.54
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1796394726,
+    "water_level_m": 2.92
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1796394701,
+    "water_level_m": 0.85
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1796394693,
+    "water_level_m": 1.16
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1796394658,
+    "water_level_m": 1.89
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1796394615,
+    "water_level_m": 1.12
+  },
+  {
     "station_name": "Kalawellawa (Millakanda)",
     "time_ut": 1796392683,
     "water_level_m": 5.07
