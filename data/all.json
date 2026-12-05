@@ -1,5 +1,45 @@
 [
   {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796499165,
+    "water_level_m": 3.84
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1796499159,
+    "water_level_m": 1.73
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1796499126,
+    "water_level_m": 1.87
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796499106,
+    "water_level_m": 1.55
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1796499103,
+    "water_level_m": 1.2
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796499097,
+    "water_level_m": 3.02
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1796499081,
+    "water_level_m": 3.4
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1796499059,
+    "water_level_m": 1.83
+  },
+  {
     "station_name": "Magura",
     "time_ut": 1796496905,
     "water_level_m": 2.29
