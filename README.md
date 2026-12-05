@@ -18,7 +18,7 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **40** measurements in the last **1 hour**.*
+*There were **16** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
@@ -38,30 +38,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-05 12:04:09 | Norwood (Kelani Ganga) | 0.79 | 🟢 Normal | 0.000 |  |
 | 2026-12-05 12:03:57 | Weraganthota (Mahaweli Ganga) | -0.93 | 🟢 Normal | -0.061 |  |
 | 2026-12-05 12:03:57 | Nakkala (Kumbukkan Oya) | 1.41 | 🟢 Normal | -0.010 |  |
-| 2026-12-05 12:03:24 | Thanthirimale (Malwathu Oya) | 1.77 | 🟢 Normal | -0.029 |  |
-| 2026-12-05 12:03:19 | Wellawaya (Kirindi Oya) | 1.13 | 🟢 Normal | 0.000 |  |
-| 2026-12-05 12:03:13 | Nawalapitiya (Mahaweli Ganga) | 1.16 | 🟢 Normal | 0.010 | 🔺 Rising |
-| 2026-12-05 12:03:13 | Glencourse (Kelani Ganga) | 9.97 | 🟢 Normal | 0.010 | 🔺 Rising |
-| 2026-12-05 12:03:11 | Thaldena (Mahaweli Ganga) | 1.16 | 🟢 Normal | 0.041 | 🔺 Rising |
-| 2026-12-05 12:02:58 | Thanamalwila (Kirindi Oya) | 1.11 | 🟢 Normal | -0.020 |  |
-| 2026-12-05 12:02:52 | Thawalama (Gin Ganga) | 2.25 | 🟢 Normal | 0.072 | 🔺 Rising |
-| 2026-12-05 12:02:48 | Urawa (Nilwala Ganga) | 0.88 | 🟢 Normal | 0.000 |  |
-| 2026-12-05 12:02:40 | Holombuwa (Kelani Ganga) | 0.76 | 🟢 Normal | 0.042 | 🔺 Rising |
-| 2026-12-05 12:02:39 | Hanwella (Kelani Ganga) | 1.80 | 🟢 Normal | -0.010 |  |
-| 2026-12-05 12:02:35 | Giriulla (Maha Oya) | 1.51 | 🟢 Normal | 0.000 |  |
-| 2026-12-05 12:02:24 | Kalawellawa (Millakanda) (Kalu Ganga) | 5.06 | 🟡 Alert | -0.033 |  |
-| 2026-12-05 12:02:17 | Ellagawa (Kalu Ganga) | 5.44 | 🟢 Normal | -0.040 |  |
-| 2026-12-05 12:02:10 | Pitabeddara (Nilwala Ganga) | 1.46 | 🟢 Normal | -0.020 |  |
-| 2026-12-05 12:01:52 | Kithulgala (Kelani Ganga) | 1.73 | 🟢 Normal | -0.023 |  |
-| 2026-12-05 12:01:47 | Yaka Wewa (Ma Oya) | 0.78 | 🟢 Normal | 0.000 |  |
-| 2026-12-05 12:01:36 | Dunamale (Aththanagalu Oya) | 2.08 | 🟢 Normal | -0.020 |  |
-| 2026-12-05 12:01:34 | Moraketiya (Walawe Ganga) | 1.72 | 🟢 Normal | 0.000 |  |
-| 2026-12-05 12:01:33 | Thalgahagoda (Nilwala Ganga) | 1.50 | 🟡 Alert | -0.011 |  |
-| 2026-12-05 12:01:24 | Moragaswewa (Deduru Oya) | 2.45 | 🟢 Normal | 0.038 | 🔺 Rising |
-| 2026-12-05 12:01:10 | Siyambalanduwa (Heda Oya) | 1.02 | 🟢 Normal | 0.000 |  |
-| 2026-12-05 12:00:53 | Horowpothana (Yan Oya) | 3.12 | 🟢 Normal | -0.023 |  |
-| 2026-12-05 12:00:26 | Kuda Oya (Kirindi Oya) | 1.56 | 🟢 Normal | 0.000 |  |
-| 2026-12-05 11:30:05 | Moragaswewa (Deduru Oya) | 2.43 | 🟢 Normal | 0.038 | 🔺 Rising |
 
 ## Latest by Station
 
