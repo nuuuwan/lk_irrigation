@@ -1,5 +1,55 @@
 [
   {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796571168,
+    "water_level_m": 4.19
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796571156,
+    "water_level_m": 2.12
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796571146,
+    "water_level_m": 10.47
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796571144,
+    "water_level_m": 1.58
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1796571130,
+    "water_level_m": 1.65
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1796571129,
+    "water_level_m": 1.94
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1796571124,
+    "water_level_m": 1.67
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1796571088,
+    "water_level_m": 0.78
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1796571083,
+    "water_level_m": 4.24
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1796571078,
+    "water_level_m": 5.9
+  },
+  {
     "station_name": "Ellagawa",
     "time_ut": 1796568996,
     "water_level_m": 5.45
