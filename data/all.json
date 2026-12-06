@@ -1,5 +1,60 @@
 [
   {
+    "station_name": "Rathnapura",
+    "time_ut": 1796589184,
+    "water_level_m": 2.29
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1796589175,
+    "water_level_m": 3.1
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1796589153,
+    "water_level_m": 3.36
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796589102,
+    "water_level_m": 4.3
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1796589093,
+    "water_level_m": 6.05
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1796589089,
+    "water_level_m": 4.58
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796589086,
+    "water_level_m": 1.61
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1796589085,
+    "water_level_m": 0.78
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796589082,
+    "water_level_m": 11.0
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796589069,
+    "water_level_m": 3.65
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1796588344,
+    "water_level_m": 3.17
+  },
+  {
     "station_name": "Badalgama",
     "time_ut": 1796587444,
     "water_level_m": 3.45
