@@ -1,5 +1,125 @@
 [
   {
+    "station_name": "Manampitiya",
+    "time_ut": 1796684627,
+    "water_level_m": 5.25
+  },
+  {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1796683697,
+    "water_level_m": 0.70104
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1796683694,
+    "water_level_m": 0.65
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1796683599,
+    "water_level_m": 2.17
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1796683469,
+    "water_level_m": 0.9
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1796683459,
+    "water_level_m": 1.04
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1796683338,
+    "water_level_m": 1.3
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1796683300,
+    "water_level_m": 1.99
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1796683234,
+    "water_level_m": 5.55
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1796683082,
+    "water_level_m": 1.29
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1796683076,
+    "water_level_m": 2.82
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1796683029,
+    "water_level_m": 4.52
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796682985,
+    "water_level_m": 1.85
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1796682943,
+    "water_level_m": 1.19
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1796682925,
+    "water_level_m": 2.26
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1796682896,
+    "water_level_m": 6.64
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1796682889,
+    "water_level_m": 1.6
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1796682845,
+    "water_level_m": 2.86
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1796682837,
+    "water_level_m": 0.52
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1796682826,
+    "water_level_m": 0.97
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1796682824,
+    "water_level_m": 1.84
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1796682814,
+    "water_level_m": 1.91
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1796682799,
+    "water_level_m": 1.87
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796682791,
+    "water_level_m": 3.4
+  },
+  {
     "station_name": "Giriulla",
     "time_ut": 1796682776,
     "water_level_m": 3.34
