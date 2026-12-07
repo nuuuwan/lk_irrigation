@@ -1,5 +1,50 @@
 [
   {
+    "station_name": "Giriulla",
+    "time_ut": 1796682776,
+    "water_level_m": 3.34
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1796682752,
+    "water_level_m": 3.2
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1796682732,
+    "water_level_m": 1.59
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1796682723,
+    "water_level_m": 1.46
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796682710,
+    "water_level_m": 5.1
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1796682702,
+    "water_level_m": 5.4
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1796682694,
+    "water_level_m": 2.75
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796682689,
+    "water_level_m": 11.1
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796682655,
+    "water_level_m": 1.69
+  },
+  {
     "station_name": "Panadugama",
     "time_ut": 1796680257,
     "water_level_m": 5.57
