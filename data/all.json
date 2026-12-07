@@ -1,5 +1,65 @@
 [
   {
+    "station_name": "Moraketiya",
+    "time_ut": 1796675610,
+    "water_level_m": 2.74
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1796675609,
+    "water_level_m": 1.93
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1796675595,
+    "water_level_m": 0.65
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1796675588,
+    "water_level_m": 3.03
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1796675585,
+    "water_level_m": 2.88
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1796675556,
+    "water_level_m": 3.23
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796675553,
+    "water_level_m": 5.0
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796675533,
+    "water_level_m": 11.3
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1796675522,
+    "water_level_m": 1.45
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796675517,
+    "water_level_m": 1.7
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796675511,
+    "water_level_m": 3.6
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1796675502,
+    "water_level_m": 6.61
+  },
+  {
     "station_name": "Holombuwa",
     "time_ut": 1796672984,
     "water_level_m": 1.56
