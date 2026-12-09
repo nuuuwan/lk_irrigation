@@ -1,5 +1,95 @@
 [
   {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796841269,
+    "water_level_m": 1.95
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796841267,
+    "water_level_m": 1.61
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796841261,
+    "water_level_m": 6.65
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1796841224,
+    "water_level_m": 1.8
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1796841211,
+    "water_level_m": 3.41
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796841211,
+    "water_level_m": 10.68
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1796841208,
+    "water_level_m": 2.4
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1796841205,
+    "water_level_m": 0.85
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1796841204,
+    "water_level_m": 0.62
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796841161,
+    "water_level_m": 7.6
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1796841151,
+    "water_level_m": 2.5
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1796841150,
+    "water_level_m": 0.75
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1796841149,
+    "water_level_m": 2.65
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1796841120,
+    "water_level_m": 2.32
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1796841115,
+    "water_level_m": 1.49
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1796841113,
+    "water_level_m": 1.3
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1796841078,
+    "water_level_m": 7.43
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796841072,
+    "water_level_m": 3.74
+  },
+  {
     "station_name": "Nakkala",
     "time_ut": 1796838575,
     "water_level_m": 2.5
