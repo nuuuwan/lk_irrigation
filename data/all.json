@@ -1,5 +1,35 @@
 [
   {
+    "station_name": "Magura",
+    "time_ut": 1796835324,
+    "water_level_m": 1.62
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1796835286,
+    "water_level_m": 1.59
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796834460,
+    "water_level_m": 3.86
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1796834396,
+    "water_level_m": 2.88
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1796834365,
+    "water_level_m": 0.86
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1796834291,
+    "water_level_m": 1.8
+  },
+  {
     "station_name": "Pitabeddara",
     "time_ut": 1796834219,
     "water_level_m": 1.34
