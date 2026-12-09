@@ -1,5 +1,120 @@
 [
   {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796774815,
+    "water_level_m": 2.15
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796774609,
+    "water_level_m": 4.44
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1796774144,
+    "water_level_m": 1.66
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1796773721,
+    "water_level_m": 2.72
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1796773702,
+    "water_level_m": 2.92
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1796773557,
+    "water_level_m": 1.69
+  },
+  {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1796773259,
+    "water_level_m": 0.54864
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1796773252,
+    "water_level_m": 2.2
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1796773217,
+    "water_level_m": 1.59
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1796773110,
+    "water_level_m": 1.94
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1796773097,
+    "water_level_m": 1.78
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1796773087,
+    "water_level_m": 4.79
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1796773006,
+    "water_level_m": 4.02
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796772998,
+    "water_level_m": 1.73
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1796772976,
+    "water_level_m": 1.94
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1796772964,
+    "water_level_m": 0.82
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1796772925,
+    "water_level_m": 1.88
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1796772922,
+    "water_level_m": 5.58
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1796772910,
+    "water_level_m": 2.37
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1796772842,
+    "water_level_m": 2.35
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1796772822,
+    "water_level_m": 7.18
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1796772811,
+    "water_level_m": 3.47
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1796772810,
+    "water_level_m": 1.02
+  },
+  {
     "station_name": "Putupaula",
     "time_ut": 1796772780,
     "water_level_m": 0.8
