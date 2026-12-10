@@ -1,5 +1,65 @@
 [
   {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796938395,
+    "water_level_m": 1.7
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1796938342,
+    "water_level_m": 1.64
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1796938341,
+    "water_level_m": 5.18
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1796938333,
+    "water_level_m": 1.15
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1796938327,
+    "water_level_m": 1.4
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1796938318,
+    "water_level_m": 1.82
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1796938262,
+    "water_level_m": 1.8
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1796938258,
+    "water_level_m": 1.74
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1796938256,
+    "water_level_m": 10.2
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796938131,
+    "water_level_m": 1.76
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1796937421,
+    "water_level_m": 3.15
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1796936853,
+    "water_level_m": 1.62
+  },
+  {
     "station_name": "Nawalapitiya",
     "time_ut": 1796936557,
     "water_level_m": 1.35
