@@ -1,5 +1,105 @@
 [
   {
+    "station_name": "Kuda Oya",
+    "time_ut": 1796904068,
+    "water_level_m": 1.72
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1796903329,
+    "water_level_m": 1.84
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1796903250,
+    "water_level_m": 3.88
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1796903093,
+    "water_level_m": 1.25
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1796902923,
+    "water_level_m": 1.25
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1796902922,
+    "water_level_m": 1.72
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1796902823,
+    "water_level_m": 5.11
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1796902815,
+    "water_level_m": 1.45
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1796902774,
+    "water_level_m": 2.28
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1796902700,
+    "water_level_m": 3.1
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1796902678,
+    "water_level_m": 0.6
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1796902655,
+    "water_level_m": 3.77
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1796902610,
+    "water_level_m": 0.87
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1796902541,
+    "water_level_m": 1.7
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1796902538,
+    "water_level_m": 4.44
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1796902527,
+    "water_level_m": 1.54
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1796902521,
+    "water_level_m": 1.7
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1796902518,
+    "water_level_m": 1.53
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1796902502,
+    "water_level_m": 1.0
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1796902499,
+    "water_level_m": 4.26
+  },
+  {
     "station_name": "Baddegama",
     "time_ut": 1796902477,
     "water_level_m": 1.32
