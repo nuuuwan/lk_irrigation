@@ -18,7 +18,7 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **39** measurements in the last **1 hour**.*
+*There were **38** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
@@ -60,7 +60,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-11 12:01:15 | Wellawaya (Kirindi Oya) | 1.04 | 🟢 Normal | 0.033 | 🔺 Rising |
 | 2026-12-11 12:00:25 | Moraketiya (Walawe Ganga) | 1.71 | 🟢 Normal | 0.000 |  |
 | 2026-12-11 12:00:09 | Nakkala (Kumbukkan Oya) | 1.70 | 🟢 Normal | -0.031 |  |
-| 2026-12-11 11:29:16 | Horowpothana (Yan Oya) | 2.85 | 🟢 Normal | -0.024 |  |
 
 ## Latest by Station
 
