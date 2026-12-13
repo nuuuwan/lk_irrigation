@@ -1,5 +1,55 @@
 [
   {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1797126928,
+    "water_level_m": 2.67
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1797126420,
+    "water_level_m": 2.25
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1797126264,
+    "water_level_m": 1.62
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1797126147,
+    "water_level_m": 2.08
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1797126132,
+    "water_level_m": 3.49
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1797126125,
+    "water_level_m": 0.76
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1797125976,
+    "water_level_m": 0.04
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1797125956,
+    "water_level_m": 0.75
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1797125923,
+    "water_level_m": 1.44
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1797125877,
+    "water_level_m": 0.84
+  },
+  {
     "station_name": "Dunamale",
     "time_ut": 1797125784,
     "water_level_m": 1.32
