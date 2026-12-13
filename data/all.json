@@ -1,5 +1,100 @@
 [
   {
+    "station_name": "Magura",
+    "time_ut": 1797120529,
+    "water_level_m": 2.37
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1797120527,
+    "water_level_m": 2.43
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1797119584,
+    "water_level_m": 2.32
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1797119465,
+    "water_level_m": 1.32
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1797119061,
+    "water_level_m": 0.76
+  },
+  {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1797118882,
+    "water_level_m": 0.7924800000000001
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1797118805,
+    "water_level_m": 0.77
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1797118737,
+    "water_level_m": 2.72
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1797118719,
+    "water_level_m": 2.72
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1797118679,
+    "water_level_m": 2.75
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1797118625,
+    "water_level_m": 2.12
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1797118589,
+    "water_level_m": 1.41
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1797118588,
+    "water_level_m": 1.14
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1797118576,
+    "water_level_m": 3.44
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1797118555,
+    "water_level_m": 1.68
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1797118554,
+    "water_level_m": 0.67
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1797118510,
+    "water_level_m": 2.91
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1797118443,
+    "water_level_m": 1.09
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1797118417,
+    "water_level_m": 1.32
+  },
+  {
     "station_name": "Manampitiya",
     "time_ut": 1797118383,
     "water_level_m": 4.2
