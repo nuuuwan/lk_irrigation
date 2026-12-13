@@ -1,5 +1,85 @@
 [
   {
+    "station_name": "Magura",
+    "time_ut": 1797140889,
+    "water_level_m": 1.79
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1797140773,
+    "water_level_m": 1.65
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1797140574,
+    "water_level_m": 1.25
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1797140517,
+    "water_level_m": 0.74
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1797140507,
+    "water_level_m": 3.54
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1797140500,
+    "water_level_m": 2.2
+  },
+  {
+    "station_name": "Weraganthota",
+    "time_ut": 1797140476,
+    "water_level_m": -0.23
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1797140467,
+    "water_level_m": 1.62
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1797140424,
+    "water_level_m": 0.74
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1797140395,
+    "water_level_m": 1.32
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1797140176,
+    "water_level_m": 10.12
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1797140163,
+    "water_level_m": 1.03
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1797140158,
+    "water_level_m": 1.7
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1797140157,
+    "water_level_m": 0.79
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1797140157,
+    "water_level_m": 4.91
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1797140143,
+    "water_level_m": 0.69
+  },
+  {
     "station_name": "Nagalagam Street",
     "time_ut": 1797140081,
     "water_level_m": 0.33528
