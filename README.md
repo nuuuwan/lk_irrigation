@@ -18,7 +18,7 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **39** measurements in the last **1 hour**.*
+*There were **38** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
@@ -60,7 +60,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-13 09:01:05 | Nawalapitiya (Mahaweli Ganga) | 1.25 | 🟢 Normal | 0.000 |  |
 | 2026-12-13 09:00:48 | Thanthirimale (Malwathu Oya) | 3.05 | 🟢 Normal | -0.051 |  |
 | 2026-12-13 09:00:29 | Wellawaya (Kirindi Oya) | 1.07 | 🟢 Normal | -0.020 |  |
-| 2026-12-13 08:35:56 | Moragaswewa (Deduru Oya) | 3.05 | 🟢 Normal | 0.151 | 🔺 Rising |
 
 ## Latest by Station
 
