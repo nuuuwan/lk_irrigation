@@ -1,5 +1,35 @@
 [
   {
+    "station_name": "Moragaswewa",
+    "time_ut": 1797131156,
+    "water_level_m": 3.05
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1797130165,
+    "water_level_m": 0.76
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1797129839,
+    "water_level_m": 0.03
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1797129780,
+    "water_level_m": 2.22
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1797129635,
+    "water_level_m": 1.98
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1797129574,
+    "water_level_m": 0.83
+  },
+  {
     "station_name": "Baddegama",
     "time_ut": 1797129451,
     "water_level_m": 1.44
