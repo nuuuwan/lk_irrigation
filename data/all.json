@@ -1,5 +1,70 @@
 [
   {
+    "station_name": "Dunamale",
+    "time_ut": 1797282258,
+    "water_level_m": 2.1
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1797281756,
+    "water_level_m": 2.49
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1797281163,
+    "water_level_m": 3.96
+  },
+  {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1797280719,
+    "water_level_m": 0.5181600000000001
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1797280650,
+    "water_level_m": 2.26
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1797280642,
+    "water_level_m": 1.97
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1797280631,
+    "water_level_m": 2.24
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1797280568,
+    "water_level_m": 0.23
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1797280519,
+    "water_level_m": 2.43
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1797280497,
+    "water_level_m": 2.95
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1797280491,
+    "water_level_m": 3.12
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1797280483,
+    "water_level_m": 1.78
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1797280462,
+    "water_level_m": 2.53
+  },
+  {
     "station_name": "Manampitiya",
     "time_ut": 1797280435,
     "water_level_m": 3.16
