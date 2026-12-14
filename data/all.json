@@ -1,5 +1,40 @@
 [
   {
+    "station_name": "Thanthirimale",
+    "time_ut": 1797227871,
+    "water_level_m": 2.56
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1797227102,
+    "water_level_m": 0.59
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1797227049,
+    "water_level_m": 1.97
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1797226962,
+    "water_level_m": 3.37
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1797226850,
+    "water_level_m": 1.15
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1797226835,
+    "water_level_m": 0.59
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1797226793,
+    "water_level_m": 4.15
+  },
+  {
     "station_name": "Dunamale",
     "time_ut": 1797226759,
     "water_level_m": 1.24
