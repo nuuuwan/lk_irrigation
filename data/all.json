@@ -1,5 +1,65 @@
 [
   {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1797207118,
+    "water_level_m": 3.22
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1797206814,
+    "water_level_m": 0.72
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1797205750,
+    "water_level_m": 2.59
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1797205538,
+    "water_level_m": 2.16
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1797205302,
+    "water_level_m": 5.66
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1797205174,
+    "water_level_m": 3.15
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1797205133,
+    "water_level_m": 1.23
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1797205027,
+    "water_level_m": 0.88
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1797204997,
+    "water_level_m": 1.75
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1797204967,
+    "water_level_m": 1.07
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1797204955,
+    "water_level_m": 0.05
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1797204876,
+    "water_level_m": 0.58
+  },
+  {
     "station_name": "Panadugama",
     "time_ut": 1797204802,
     "water_level_m": 3.23
