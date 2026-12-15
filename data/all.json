@@ -1,5 +1,55 @@
 [
   {
+    "station_name": "Pitabeddara",
+    "time_ut": 1797346068,
+    "water_level_m": 1.22
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1797345804,
+    "water_level_m": 1.14
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1797345792,
+    "water_level_m": 3.43
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1797345726,
+    "water_level_m": 3.3
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1797345685,
+    "water_level_m": 1.67
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1797345545,
+    "water_level_m": 2.19
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1797345400,
+    "water_level_m": 1.15
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1797345398,
+    "water_level_m": 10.45
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1797345388,
+    "water_level_m": 2.91
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1797345384,
+    "water_level_m": 2.23
+  },
+  {
     "station_name": "Badalgama",
     "time_ut": 1797345372,
     "water_level_m": 3.42
