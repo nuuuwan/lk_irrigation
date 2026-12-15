@@ -1,5 +1,50 @@
 [
   {
+    "station_name": "Katharagama",
+    "time_ut": 1797342826,
+    "water_level_m": -0.03
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1797342287,
+    "water_level_m": 1.09
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1797342239,
+    "water_level_m": 3.1
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1797341966,
+    "water_level_m": 3.46
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1797341837,
+    "water_level_m": 7.7
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1797341825,
+    "water_level_m": 3.26
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1797341800,
+    "water_level_m": 2.25
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1797341791,
+    "water_level_m": 2.98
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1797341775,
+    "water_level_m": 1.32
+  },
+  {
     "station_name": "Peradeniya",
     "time_ut": 1797341744,
     "water_level_m": 3.31
