@@ -1,15 +1,15 @@
 # lk_irrigation 🇱🇰
 
 ![Status: Live](https://img.shields.io/badge/status-live-brightgreen)
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--15_09:07:41-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--15_09:23:02-green)
 
 Realtime Data about *River Water Levels* in Sri Lanka, from the [Irrigation Deptartment](https://www.irrigation.gov.lk)'s [Hydrology and Disaster Management](https://www.irrigation.gov.lk/web/index.php?option=com_content&view=article&id=27&Itemid=128&lang=en) Division.
 
-- [Complete Dataset](data/rwlds) with **343,065 measurements** from **39** stations.
+- [Complete Dataset](data/rwlds) with **343,066 measurements** from **39** stations.
 - [Scrape and load logic](src/lk_irrigation/rwld/RiverWaterLevelDataLoadMixin.py)
 - [Original Data source](https://www.arcgis.com/apps/dashboards/2cffe83c9ff5497d97375498bdf3ff38)
 
-🇱🇰 River water alerts: 🟠 Pitabeddara — Minor Flood; 🟡 Manampitiya — Alert; 🟡 Panadugama — Alert; 🟡 Moraketiya — Alert
+🇱🇰 River water alerts: 🟡 Manampitiya — Alert; 🟡 Panadugama — Alert; 🟡 Moraketiya — Alert
 Source: Sri Lanka Irrigation Department https://www.irrigation.gov.lk
 Repo: https://github.com/nuuuwan/lk_irrigation
 ## River Water Level Map
@@ -18,11 +18,12 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **39** measurements in the last **1 hour**.*
+*There were **40** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
-| 2026-12-15 09:07:41 | Pitabeddara (Nilwala Ganga) | 6.30 | 🟠 Minor Flood | 3.145 | 🔺 Rising |
+| 2026-12-15 09:23:02 | Pitabeddara (Nilwala Ganga) | 3.05 | 🟢 Normal | -12.704 |  |
+| 2026-12-15 09:07:41 | Pitabeddara (Nilwala Ganga) | 6.30 | 🟠 Minor Flood | -12.704 |  |
 | 2026-12-15 09:07:19 | Badalgama (Maha Oya) | 4.49 | 🟢 Normal | 0.065 | 🔺 Rising |
 | 2026-12-15 09:06:18 | Padiyathalawa (Maduru Oya) | 1.15 | 🟢 Normal | -0.011 |  |
 | 2026-12-15 09:06:07 | Magura (Kalu Ganga) | 1.75 | 🟢 Normal | -0.037 |  |
@@ -68,7 +69,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
-| 2026-12-15 09:07:41 | Pitabeddara (Nilwala Ganga) | 6.30 | 🟠 Minor Flood | 3.145 | 🔺 Rising |
 | 2026-12-15 09:03:38 | Manampitiya (Mahaweli Ganga) | 3.23 | 🟡 Alert | 0.030 | 🔺 Rising |
 | 2026-12-15 09:05:34 | Panadugama (Nilwala Ganga) | 5.52 | 🟡 Alert | 0.020 | 🔺 Rising |
 | 2026-12-15 09:02:46 | Moraketiya (Walawe Ganga) | 3.10 | 🟡 Alert | -0.020 |  |
@@ -107,12 +107,9 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-15 08:03:21 | Deraniyagala (Kelani Ganga) | 1.05 | 🟢 Normal | -0.177 |  |
 | 2026-12-15 09:02:33 | Glencourse (Kelani Ganga) | 12.15 | 🟢 Normal | -0.238 |  |
 | 2026-12-15 09:01:36 | Giriulla (Maha Oya) | 3.24 | 🟢 Normal | -0.248 |  |
+| 2026-12-15 09:23:02 | Pitabeddara (Nilwala Ganga) | 3.05 | 🟢 Normal | -12.704 |  |
 
 ## River Water Level Charts by Station
-
-### Pitabeddara (Nilwala Ganga)
-
-![Pitabeddara](images/stations/pitabeddara.png)
 
 ### Manampitiya (Mahaweli Ganga)
 
@@ -265,6 +262,10 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 ### Giriulla (Maha Oya)
 
 ![Giriulla](images/stations/giriulla.png)
+
+### Pitabeddara (Nilwala Ganga)
+
+![Pitabeddara](images/stations/pitabeddara.png)
 
 ![Maintainer](https://img.shields.io/badge/maintainer-nuuuwan-red)
 ![MadeWith](https://img.shields.io/badge/made_with-python-blue)
