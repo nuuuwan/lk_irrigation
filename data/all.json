@@ -1,5 +1,70 @@
 [
   {
+    "station_name": "Magura",
+    "time_ut": 1797374527,
+    "water_level_m": 1.99
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1797374457,
+    "water_level_m": 0.85
+  },
+  {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1797374383,
+    "water_level_m": 0.5181600000000001
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1797374337,
+    "water_level_m": 1.39
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1797374202,
+    "water_level_m": 1.26
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1797374194,
+    "water_level_m": 1.1
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1797374175,
+    "water_level_m": 1.14
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1797374164,
+    "water_level_m": 0.85
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1797374149,
+    "water_level_m": -0.01
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1797374137,
+    "water_level_m": 2.51
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1797374090,
+    "water_level_m": 3.1
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1797374084,
+    "water_level_m": 3.3
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1797374081,
+    "water_level_m": 2.98
+  },
+  {
     "station_name": "Thawalama",
     "time_ut": 1797374076,
     "water_level_m": 2.42
