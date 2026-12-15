@@ -1,5 +1,25 @@
 [
   {
+    "station_name": "Moraketiya",
+    "time_ut": 1797324779,
+    "water_level_m": 3.07
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1797324372,
+    "water_level_m": 1.67
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1797324095,
+    "water_level_m": 1.71
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1797324030,
+    "water_level_m": 1.09
+  },
+  {
     "station_name": "Horowpothana",
     "time_ut": 1797323943,
     "water_level_m": 2.46
