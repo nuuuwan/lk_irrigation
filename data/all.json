@@ -1,5 +1,25 @@
 [
   {
+    "station_name": "Dunamale",
+    "time_ut": 1797403664,
+    "water_level_m": 2.38
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1797403550,
+    "water_level_m": 1.71
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1797403397,
+    "water_level_m": 1.1
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1797403177,
+    "water_level_m": 2.0
+  },
+  {
     "station_name": "Nagalagam Street",
     "time_ut": 1797403050,
     "water_level_m": 0.3048
