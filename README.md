@@ -18,7 +18,7 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 
 ## Latest measurements
 
-*There were **40** measurements in the last **1 hour**.*
+*There were **37** measurements in the last **1 hour**.*
 
 | Measured At | Station (River Basin) | Level (m) | Alert Level | Rate-of-Rise (m/hr) | Rising Alert |
 | --- | --- | ---: | --- | ---: | --- |
@@ -59,9 +59,6 @@ Repo: https://github.com/nuuuwan/lk_irrigation
 | 2026-12-16 06:00:29 | Wellawaya (Kirindi Oya) | 1.15 | 🟢 Normal | -0.010 |  |
 | 2026-12-16 06:00:20 | Horowpothana (Yan Oya) | 2.40 | 🟢 Normal | 0.000 |  |
 | 2026-12-16 06:00:11 | Thawalama (Gin Ganga) | 2.10 | 🟢 Normal | -0.222 |  |
-| 2026-12-16 05:48:31 | Siyambalanduwa (Heda Oya) | 1.07 | 🟢 Normal | -0.082 |  |
-| 2026-12-16 05:37:24 | Norwood (Kelani Ganga) | 0.87 | 🟢 Normal | 0.000 |  |
-| 2026-12-16 05:31:34 | Pitabeddara (Nilwala Ganga) | 1.17 | 🟢 Normal | 0.036 | 🔺 Rising |
 
 ## Latest by Station
 
