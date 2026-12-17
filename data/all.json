@@ -1,5 +1,60 @@
 [
   {
+    "station_name": "Moragaswewa",
+    "time_ut": 1797474758,
+    "water_level_m": 1.66
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1797474748,
+    "water_level_m": 0.74
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1797474743,
+    "water_level_m": 1.15
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1797474732,
+    "water_level_m": 2.8
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1797474731,
+    "water_level_m": 1.56
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1797474697,
+    "water_level_m": 1.13
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1797474683,
+    "water_level_m": 1.53
+  },
+  {
+    "station_name": "Thanthirimale",
+    "time_ut": 1797474659,
+    "water_level_m": 2.17
+  },
+  {
+    "station_name": "Weraganthota",
+    "time_ut": 1797474639,
+    "water_level_m": -1.1
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1797474625,
+    "water_level_m": 1.27
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1797474608,
+    "water_level_m": 0.95
+  },
+  {
     "station_name": "Panadugama",
     "time_ut": 1797473093,
     "water_level_m": 3.56
