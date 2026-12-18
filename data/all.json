@@ -1,5 +1,90 @@
 [
   {
+    "station_name": "Dunamale",
+    "time_ut": 1797604392,
+    "water_level_m": 1.26
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1797604372,
+    "water_level_m": 1.51
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1797604371,
+    "water_level_m": 1.01
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1797604369,
+    "water_level_m": 1.43
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1797604361,
+    "water_level_m": 2.68
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1797604328,
+    "water_level_m": 0.57
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1797604322,
+    "water_level_m": 1.09
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1797604316,
+    "water_level_m": 1.49
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1797604308,
+    "water_level_m": 0.95
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1797604307,
+    "water_level_m": 1.14
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1797604295,
+    "water_level_m": 2.8
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1797604286,
+    "water_level_m": 4.9
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1797604267,
+    "water_level_m": 1.05
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1797604242,
+    "water_level_m": 1.33
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1797604239,
+    "water_level_m": 1.18
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1797604237,
+    "water_level_m": 2.33
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1797604215,
+    "water_level_m": 1.34
+  },
+  {
     "station_name": "Thaldena",
     "time_ut": 1797602115,
     "water_level_m": 0.73
