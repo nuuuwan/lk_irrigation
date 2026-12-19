@@ -1,5 +1,40 @@
 [
   {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1797719552,
+    "water_level_m": 2.38
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1797719529,
+    "water_level_m": 0.99
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1797719519,
+    "water_level_m": 0.58
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1797719494,
+    "water_level_m": 2.38
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1797719484,
+    "water_level_m": 0.94
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1797719481,
+    "water_level_m": 1.1
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1797719480,
+    "water_level_m": 2.51
+  },
+  {
     "station_name": "Dunamale",
     "time_ut": 1797717625,
     "water_level_m": 1.3
