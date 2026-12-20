@@ -1,5 +1,60 @@
 [
   {
+    "station_name": "Kithulgala",
+    "time_ut": 1797795133,
+    "water_level_m": 1.68
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1797795130,
+    "water_level_m": 0.57
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1797795129,
+    "water_level_m": 1.77
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1797795094,
+    "water_level_m": 0.58
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1797795081,
+    "water_level_m": 4.68
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1797795073,
+    "water_level_m": 2.18
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1797795063,
+    "water_level_m": 1.22
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1797795045,
+    "water_level_m": 1.0
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1797795044,
+    "water_level_m": 0.86
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1797795036,
+    "water_level_m": 0.99
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1797795030,
+    "water_level_m": 1.25
+  },
+  {
     "station_name": "Urawa",
     "time_ut": 1797793034,
     "water_level_m": 0.94
