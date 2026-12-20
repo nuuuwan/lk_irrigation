@@ -1,5 +1,120 @@
 [
   {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1797802931,
+    "water_level_m": 0.54864
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1797802878,
+    "water_level_m": 1.18
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1797802877,
+    "water_level_m": 1.18
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1797802876,
+    "water_level_m": 1.18
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1797802849,
+    "water_level_m": 0.54
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1797802806,
+    "water_level_m": 0.57
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1797802716,
+    "water_level_m": 1.21
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1797802683,
+    "water_level_m": 0.44
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1797802628,
+    "water_level_m": 1.49
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1797802615,
+    "water_level_m": 2.56
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1797802606,
+    "water_level_m": 2.1
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1797802545,
+    "water_level_m": 4.67
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1797802544,
+    "water_level_m": 2.42
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1797802544,
+    "water_level_m": 4.68
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1797802486,
+    "water_level_m": 9.56
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1797802462,
+    "water_level_m": 1.16
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1797802455,
+    "water_level_m": 2.31
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1797802443,
+    "water_level_m": 1.08
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1797802443,
+    "water_level_m": 0.98
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1797802436,
+    "water_level_m": 1.63
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1797802423,
+    "water_level_m": 0.72
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1797802383,
+    "water_level_m": 3.49
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1797802378,
+    "water_level_m": 1.45
+  },
+  {
     "station_name": "Padiyathalawa",
     "time_ut": 1797802328,
     "water_level_m": 0.98
