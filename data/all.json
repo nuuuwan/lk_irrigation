@@ -1,6 +1,76 @@
 [
   {
     "station_name": "Rathnapura",
+    "time_ut": 1797885174,
+    "water_level_m": 1.09
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1797885168,
+    "water_level_m": 1.02
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1797885163,
+    "water_level_m": 1.0
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1797885136,
+    "water_level_m": 1.13
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1797885131,
+    "water_level_m": 2.48
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1797885127,
+    "water_level_m": 3.1
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1797885112,
+    "water_level_m": 0.56
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1797885069,
+    "water_level_m": 0.99
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1797885067,
+    "water_level_m": 9.53
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1797885066,
+    "water_level_m": 1.13
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1797885039,
+    "water_level_m": 1.16
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1797885010,
+    "water_level_m": 2.25
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1797884206,
+    "water_level_m": 3.11
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1797884137,
+    "water_level_m": 0.44
+  },
+  {
+    "station_name": "Rathnapura",
     "time_ut": 1797883103,
     "water_level_m": 1.1
   },
