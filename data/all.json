@@ -1,5 +1,95 @@
 [
   {
+    "station_name": "Thaldena",
+    "time_ut": 1798131433,
+    "water_level_m": 0.73
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1798130805,
+    "water_level_m": 2.36
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1798130687,
+    "water_level_m": 2.41
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1798130656,
+    "water_level_m": 3.63
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1798130474,
+    "water_level_m": 1.16
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1798130402,
+    "water_level_m": 1.03
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1798130259,
+    "water_level_m": 1.92
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1798130218,
+    "water_level_m": 0.2
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1798130174,
+    "water_level_m": 0.8
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1798130161,
+    "water_level_m": 1.76
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1798130112,
+    "water_level_m": 1.17
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1798130067,
+    "water_level_m": 9.15
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1798130064,
+    "water_level_m": 2.02
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1798130023,
+    "water_level_m": 1.25
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1798130019,
+    "water_level_m": 0.91
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1798130018,
+    "water_level_m": 0.5
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1798130012,
+    "water_level_m": 0.25
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798130003,
+    "water_level_m": 1.31
+  },
+  {
     "station_name": "Peradeniya",
     "time_ut": 1798129988,
     "water_level_m": 2.12
