@@ -1,5 +1,70 @@
 [
   {
+    "station_name": "Kithulgala",
+    "time_ut": 1798205565,
+    "water_level_m": 1.6
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1798205561,
+    "water_level_m": 3.63
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1798205559,
+    "water_level_m": 0.5
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1798205547,
+    "water_level_m": 2.25
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1798205546,
+    "water_level_m": 1.17
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1798205524,
+    "water_level_m": 0.56
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1798205504,
+    "water_level_m": 1.69
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1798205500,
+    "water_level_m": 1.39
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1798205477,
+    "water_level_m": 1.27
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1798205474,
+    "water_level_m": 1.2
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1798205472,
+    "water_level_m": 1.02
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798205438,
+    "water_level_m": 1.35
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1798205412,
+    "water_level_m": 2.06
+  },
+  {
     "station_name": "Dunamale",
     "time_ut": 1798203004,
     "water_level_m": 0.89
