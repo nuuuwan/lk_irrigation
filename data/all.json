@@ -1,5 +1,100 @@
 [
   {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1798318519,
+    "water_level_m": 3.82
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1798318420,
+    "water_level_m": 2.06
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1798317822,
+    "water_level_m": 1.47
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1798317734,
+    "water_level_m": 2.08
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1798317586,
+    "water_level_m": 3.97
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1798317544,
+    "water_level_m": 0.68
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1798317384,
+    "water_level_m": 0.28
+  },
+  {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1798317370,
+    "water_level_m": 0.54864
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1798317351,
+    "water_level_m": 0.52
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1798317350,
+    "water_level_m": 1.7
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1798317339,
+    "water_level_m": 2.08
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1798317322,
+    "water_level_m": 1.35
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1798317309,
+    "water_level_m": 1.35
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1798317297,
+    "water_level_m": 0.9
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1798317257,
+    "water_level_m": 1.55
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1798317250,
+    "water_level_m": 2.42
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1798317210,
+    "water_level_m": 1.35
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1798317204,
+    "water_level_m": 8.97
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1798317192,
+    "water_level_m": 2.18
+  },
+  {
     "station_name": "Thalgahagoda",
     "time_ut": 1798317179,
     "water_level_m": 0.77
