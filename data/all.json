@@ -1,5 +1,75 @@
 [
   {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1798291972,
+    "water_level_m": 1.03
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1798291949,
+    "water_level_m": 1.68
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1798291936,
+    "water_level_m": 0.55
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1798291936,
+    "water_level_m": 0.46
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1798291930,
+    "water_level_m": 1.6
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1798291911,
+    "water_level_m": 1.15
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1798291900,
+    "water_level_m": 8.88
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1798291891,
+    "water_level_m": 2.19
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1798291889,
+    "water_level_m": 1.37
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1798291879,
+    "water_level_m": 1.68
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1798291868,
+    "water_level_m": 1.42
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1798291842,
+    "water_level_m": 1.57
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798291827,
+    "water_level_m": 1.29
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1798291719,
+    "water_level_m": 1.35
+  },
+  {
     "station_name": "Thaldena",
     "time_ut": 1798288804,
     "water_level_m": 0.96
