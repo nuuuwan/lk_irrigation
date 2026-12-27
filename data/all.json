@@ -1,5 +1,60 @@
 [
   {
+    "station_name": "Kuda Oya",
+    "time_ut": 1798375452,
+    "water_level_m": 1.4
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1798375365,
+    "water_level_m": 1.25
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1798375231,
+    "water_level_m": 1.65
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1798375103,
+    "water_level_m": 3.31
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1798375047,
+    "water_level_m": 1.9
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1798374973,
+    "water_level_m": 0.47
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1798374971,
+    "water_level_m": 1.76
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1798374961,
+    "water_level_m": 1.14
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1798374953,
+    "water_level_m": 1.32
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1798374935,
+    "water_level_m": 1.97
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1798374869,
+    "water_level_m": 1.14
+  },
+  {
     "station_name": "Norwood",
     "time_ut": 1798374846,
     "water_level_m": 1.22
