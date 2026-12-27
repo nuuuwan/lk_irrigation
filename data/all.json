@@ -1,5 +1,50 @@
 [
   {
+    "station_name": "Peradeniya",
+    "time_ut": 1798389167,
+    "water_level_m": 2.21
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1798389166,
+    "water_level_m": 3.38
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1798389155,
+    "water_level_m": 0.86
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1798389088,
+    "water_level_m": 1.08
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1798389059,
+    "water_level_m": 0.62
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1798389048,
+    "water_level_m": 1.33
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798389035,
+    "water_level_m": 1.28
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1798389011,
+    "water_level_m": 2.73
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1798387813,
+    "water_level_m": 0.13
+  },
+  {
     "station_name": "Panadugama",
     "time_ut": 1798386134,
     "water_level_m": 3.21
