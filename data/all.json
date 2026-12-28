@@ -1,5 +1,95 @@
 [
   {
+    "station_name": "Rathnapura",
+    "time_ut": 1798471995,
+    "water_level_m": 1.45
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1798471992,
+    "water_level_m": 1.12
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1798471988,
+    "water_level_m": 1.19
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1798471987,
+    "water_level_m": 0.51
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1798471985,
+    "water_level_m": 1.69
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1798471976,
+    "water_level_m": 0.74
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1798471973,
+    "water_level_m": 0.85
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1798471972,
+    "water_level_m": 0.55
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1798471964,
+    "water_level_m": 0.98
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1798471955,
+    "water_level_m": 9.2
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1798471928,
+    "water_level_m": 1.0
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1798471923,
+    "water_level_m": 1.96
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1798471879,
+    "water_level_m": 1.35
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1798471864,
+    "water_level_m": 1.26
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798471852,
+    "water_level_m": 1.27
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1798471850,
+    "water_level_m": 0.6
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1798471835,
+    "water_level_m": 1.32
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1798471827,
+    "water_level_m": 2.26
+  },
+  {
     "station_name": "Peradeniya",
     "time_ut": 1798468785,
     "water_level_m": 1.86
