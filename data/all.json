@@ -1,5 +1,35 @@
 [
   {
+    "station_name": "Dunamale",
+    "time_ut": 1798433378,
+    "water_level_m": 0.97
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1798433333,
+    "water_level_m": 1.02
+  },
+  {
+    "station_name": "Galgamuwa",
+    "time_ut": 1798432764,
+    "water_level_m": 0.23
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1798432723,
+    "water_level_m": 0.45
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1798432640,
+    "water_level_m": 1.66
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1798432635,
+    "water_level_m": 1.06
+  },
+  {
     "station_name": "Kithulgala",
     "time_ut": 1798432574,
     "water_level_m": 1.66
