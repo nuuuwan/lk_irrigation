@@ -1,5 +1,55 @@
 [
   {
+    "station_name": "Giriulla",
+    "time_ut": 1798497193,
+    "water_level_m": 1.11
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1798497148,
+    "water_level_m": 1.36
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1798497120,
+    "water_level_m": 1.65
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1798497101,
+    "water_level_m": 1.92
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1798497069,
+    "water_level_m": 5.11
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798497051,
+    "water_level_m": 1.29
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798497050,
+    "water_level_m": 1.29
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1798497048,
+    "water_level_m": 0.79
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1798497031,
+    "water_level_m": 1.01
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1798497025,
+    "water_level_m": 3.4
+  },
+  {
     "station_name": "Thawalama",
     "time_ut": 1798494643,
     "water_level_m": 1.67
