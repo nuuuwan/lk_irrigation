@@ -1,5 +1,30 @@
 [
   {
+    "station_name": "Dunamale",
+    "time_ut": 1798429330,
+    "water_level_m": 0.98
+  },
+  {
+    "station_name": "Weraganthota",
+    "time_ut": 1798429319,
+    "water_level_m": -1.08
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1798429233,
+    "water_level_m": 0.54
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1798429068,
+    "water_level_m": 1.74
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1798428997,
+    "water_level_m": 1.12
+  },
+  {
     "station_name": "Thaldena",
     "time_ut": 1798428966,
     "water_level_m": 0.79
