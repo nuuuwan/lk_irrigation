@@ -1,5 +1,100 @@
 [
   {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1798567312,
+    "water_level_m": 0.27432
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1798566619,
+    "water_level_m": 1.48
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1798566410,
+    "water_level_m": 0.53
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1798566218,
+    "water_level_m": 2.31
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1798566169,
+    "water_level_m": 1.04
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1798566122,
+    "water_level_m": 3.61
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1798566056,
+    "water_level_m": 0.7
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1798565963,
+    "water_level_m": 1.7
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1798565882,
+    "water_level_m": 1.55
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1798565862,
+    "water_level_m": 1.24
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1798565801,
+    "water_level_m": 0.22
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1798565779,
+    "water_level_m": 0.57
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1798565761,
+    "water_level_m": 0.51
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1798565745,
+    "water_level_m": 2.21
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1798565745,
+    "water_level_m": 1.06
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1798565675,
+    "water_level_m": 3.9
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1798565656,
+    "water_level_m": 1.68
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1798565651,
+    "water_level_m": 0.62
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1798565614,
+    "water_level_m": 1.1
+  },
+  {
     "station_name": "Deraniyagala",
     "time_ut": 1798565548,
     "water_level_m": 0.88
