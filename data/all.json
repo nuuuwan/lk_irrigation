@@ -1,5 +1,60 @@
 [
   {
+    "station_name": "Dunamale",
+    "time_ut": 1798583547,
+    "water_level_m": 1.95
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1798583529,
+    "water_level_m": 1.78
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1798583511,
+    "water_level_m": 0.65
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1798583495,
+    "water_level_m": 2.09
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1798583482,
+    "water_level_m": 5.1
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1798583477,
+    "water_level_m": 2.0
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1798583476,
+    "water_level_m": 2.44
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1798583397,
+    "water_level_m": 1.83
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1798583135,
+    "water_level_m": 1.7
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1798582257,
+    "water_level_m": 2.41
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1798582114,
+    "water_level_m": 3.43
+  },
+  {
     "station_name": "Nawalapitiya",
     "time_ut": 1798581396,
     "water_level_m": 1.8
