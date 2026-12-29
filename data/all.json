@@ -1,5 +1,205 @@
 [
   {
+    "station_name": "Magura",
+    "time_ut": 1798526433,
+    "water_level_m": 1.88
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1798526389,
+    "water_level_m": 0.39
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1798526334,
+    "water_level_m": 0.86
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1798526253,
+    "water_level_m": 0.39
+  },
+  {
+    "station_name": "Galgamuwa",
+    "time_ut": 1798526236,
+    "water_level_m": 0.73
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1798526186,
+    "water_level_m": 0.45
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1798526175,
+    "water_level_m": 0.68
+  },
+  {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1798526158,
+    "water_level_m": 0.1524
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1798526153,
+    "water_level_m": 1.93
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1798526150,
+    "water_level_m": 0.2
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1798526112,
+    "water_level_m": 1.32
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1798526092,
+    "water_level_m": 1.14
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1798526090,
+    "water_level_m": 1.49
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1798526079,
+    "water_level_m": 3.15
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1798526077,
+    "water_level_m": 1.1
+  },
+  {
+    "station_name": "Urawa",
+    "time_ut": 1798526065,
+    "water_level_m": 0.64
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1798526060,
+    "water_level_m": 9.21
+  },
+  {
+    "station_name": "Thaldena",
+    "time_ut": 1798526059,
+    "water_level_m": 0.75
+  },
+  {
+    "station_name": "Deraniyagala",
+    "time_ut": 1798526035,
+    "water_level_m": 0.39
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1798526021,
+    "water_level_m": 2.22
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1798526009,
+    "water_level_m": 2.21
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1798525989,
+    "water_level_m": 0.95
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1798525975,
+    "water_level_m": 2.91
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1798525968,
+    "water_level_m": 5.17
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1798525964,
+    "water_level_m": 2.29
+  },
+  {
+    "station_name": "Putupaula",
+    "time_ut": 1798525962,
+    "water_level_m": 0.46
+  },
+  {
+    "station_name": "Thawalama",
+    "time_ut": 1798525947,
+    "water_level_m": 1.53
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1798525946,
+    "water_level_m": 1.24
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798525945,
+    "water_level_m": 1.27
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1798525940,
+    "water_level_m": 1.69
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1798525930,
+    "water_level_m": 1.34
+  },
+  {
+    "station_name": "Manampitiya",
+    "time_ut": 1798525929,
+    "water_level_m": 2.21
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1798525904,
+    "water_level_m": 0.7
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1798525898,
+    "water_level_m": 1.32
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1798525897,
+    "water_level_m": 0.78
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1798525889,
+    "water_level_m": 1.06
+  },
+  {
+    "station_name": "Thanthirimale",
+    "time_ut": 1798525881,
+    "water_level_m": 1.48
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1798525874,
+    "water_level_m": 0.96
+  },
+  {
+    "station_name": "Moraketiya",
+    "time_ut": 1798525843,
+    "water_level_m": 1.0
+  },
+  {
+    "station_name": "Weraganthota",
+    "time_ut": 1798525827,
+    "water_level_m": -1.25
+  },
+  {
     "station_name": "Urawa",
     "time_ut": 1798524217,
     "water_level_m": 0.64
