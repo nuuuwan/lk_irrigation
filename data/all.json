@@ -1,5 +1,70 @@
 [
   {
+    "station_name": "Magura",
+    "time_ut": 1798541297,
+    "water_level_m": 1.81
+  },
+  {
+    "station_name": "Horowpothana",
+    "time_ut": 1798540778,
+    "water_level_m": 2.36
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1798540739,
+    "water_level_m": 1.73
+  },
+  {
+    "station_name": "Dunamale",
+    "time_ut": 1798540695,
+    "water_level_m": 0.88
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1798540670,
+    "water_level_m": 3.06
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1798540625,
+    "water_level_m": 0.88
+  },
+  {
+    "station_name": "Galgamuwa",
+    "time_ut": 1798540521,
+    "water_level_m": 0.8
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1798540512,
+    "water_level_m": 9.19
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1798540500,
+    "water_level_m": 1.26
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1798540492,
+    "water_level_m": 0.2
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1798540489,
+    "water_level_m": 1.39
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1798540483,
+    "water_level_m": 2.22
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1798540478,
+    "water_level_m": 5.06
+  },
+  {
     "station_name": "Nagalagam Street",
     "time_ut": 1798540469,
     "water_level_m": 0.54864
