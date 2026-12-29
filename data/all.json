@@ -1,5 +1,65 @@
 [
   {
+    "station_name": "Kuda Oya",
+    "time_ut": 1798543951,
+    "water_level_m": 1.33
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1798543946,
+    "water_level_m": 1.92
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1798543942,
+    "water_level_m": 2.48
+  },
+  {
+    "station_name": "Hanwella",
+    "time_ut": 1798543941,
+    "water_level_m": 0.86
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798543933,
+    "water_level_m": 1.18
+  },
+  {
+    "station_name": "Katharagama",
+    "time_ut": 1798543932,
+    "water_level_m": 0.2
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1798543924,
+    "water_level_m": 0.47
+  },
+  {
+    "station_name": "Siyambalanduwa",
+    "time_ut": 1798543915,
+    "water_level_m": 1.16
+  },
+  {
+    "station_name": "Baddegama",
+    "time_ut": 1798543888,
+    "water_level_m": 1.22
+  },
+  {
+    "station_name": "Padiyathalawa",
+    "time_ut": 1798543873,
+    "water_level_m": 1.12
+  },
+  {
+    "station_name": "Thanamalwila",
+    "time_ut": 1798543869,
+    "water_level_m": 1.24
+  },
+  {
+    "station_name": "Weraganthota",
+    "time_ut": 1798543816,
+    "water_level_m": -1.26
+  },
+  {
     "station_name": "Magura",
     "time_ut": 1798541297,
     "water_level_m": 1.81
