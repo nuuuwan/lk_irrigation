@@ -1,5 +1,105 @@
 [
   {
+    "station_name": "Galgamuwa",
+    "time_ut": 1798606197,
+    "water_level_m": 0.71
+  },
+  {
+    "station_name": "Holombuwa",
+    "time_ut": 1798606019,
+    "water_level_m": 0.68
+  },
+  {
+    "station_name": "Thanthirimale",
+    "time_ut": 1798605709,
+    "water_level_m": 1.65
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1798605668,
+    "water_level_m": 0.78
+  },
+  {
+    "station_name": "Pitabeddara",
+    "time_ut": 1798605667,
+    "water_level_m": 0.78
+  },
+  {
+    "station_name": "Panadugama",
+    "time_ut": 1798605657,
+    "water_level_m": 3.35
+  },
+  {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1798605653,
+    "water_level_m": 1.25
+  },
+  {
+    "station_name": "Norwood",
+    "time_ut": 1798605452,
+    "water_level_m": 0.87
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1798605424,
+    "water_level_m": 2.59
+  },
+  {
+    "station_name": "Badalgama",
+    "time_ut": 1798605387,
+    "water_level_m": 2.23
+  },
+  {
+    "station_name": "Rathnapura",
+    "time_ut": 1798605373,
+    "water_level_m": 2.58
+  },
+  {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1798605341,
+    "water_level_m": 0.3048
+  },
+  {
+    "station_name": "Peradeniya",
+    "time_ut": 1798605331,
+    "water_level_m": 2.5
+  },
+  {
+    "station_name": "Glencourse",
+    "time_ut": 1798605323,
+    "water_level_m": 10.15
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1798605291,
+    "water_level_m": 1.72
+  },
+  {
+    "station_name": "Kithulgala",
+    "time_ut": 1798605289,
+    "water_level_m": 1.65
+  },
+  {
+    "station_name": "Yaka Wewa",
+    "time_ut": 1798605278,
+    "water_level_m": 0.64
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1798605258,
+    "water_level_m": 5.04
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1798605252,
+    "water_level_m": 2.13
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1798605248,
+    "water_level_m": 0.68
+  },
+  {
     "station_name": "Thawalama",
     "time_ut": 1798605222,
     "water_level_m": 1.65
