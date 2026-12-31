@@ -1,5 +1,70 @@
 [
   {
+    "station_name": "Nawalapitiya",
+    "time_ut": 1798741962,
+    "water_level_m": 0.97
+  },
+  {
+    "station_name": "Nagalagam Street",
+    "time_ut": 1798741942,
+    "water_level_m": 0.33528
+  },
+  {
+    "station_name": "Nakkala",
+    "time_ut": 1798741939,
+    "water_level_m": 1.67
+  },
+  {
+    "station_name": "Giriulla",
+    "time_ut": 1798741928,
+    "water_level_m": 1.11
+  },
+  {
+    "station_name": "Ellagawa",
+    "time_ut": 1798741896,
+    "water_level_m": 4.86
+  },
+  {
+    "station_name": "Kuda Oya",
+    "time_ut": 1798741889,
+    "water_level_m": 1.55
+  },
+  {
+    "station_name": "Kalawellawa (Millakanda)",
+    "time_ut": 1798741877,
+    "water_level_m": 2.31
+  },
+  {
+    "station_name": "Moragaswewa",
+    "time_ut": 1798741876,
+    "water_level_m": 0.93
+  },
+  {
+    "station_name": "Magura",
+    "time_ut": 1798741825,
+    "water_level_m": 1.5
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798741807,
+    "water_level_m": 1.39
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798741739,
+    "water_level_m": 1.39
+  },
+  {
+    "station_name": "Thalgahagoda",
+    "time_ut": 1798740762,
+    "water_level_m": 0.46
+  },
+  {
+    "station_name": "Wellawaya",
+    "time_ut": 1798740435,
+    "water_level_m": 1.395
+  },
+  {
     "station_name": "Moraketiya",
     "time_ut": 1798739685,
     "water_level_m": 1.8
