@@ -1,5 +1,10 @@
 [
   {
+    "station_name": "Galgamuwa",
+    "time_ut": 1798678759,
+    "water_level_m": 0.48
+  },
+  {
     "station_name": "Magura",
     "time_ut": 1798677578,
     "water_level_m": 2.21
